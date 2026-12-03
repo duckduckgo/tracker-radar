@@ -7,8 +7,8 @@
     "source": [
         "DuckDuckGo-CA"
     ],
-    "prevalence": 0.000303,
-    "sites": 3,
+    "prevalence": 0.000404,
+    "sites": 4,
     "subdomains": [
         "via"
     ],
@@ -16,7 +16,33 @@
     "fingerprinting": 2,
     "resources": [
         {
-            "rule": "batch\\.com\\/v4\\/worker\\.min\\.js",
+            "rule": "batch\\.com\\/v4\\/bootstrap\\.min\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "via"
+            ],
+            "apis": {
+                "console.memory": 2,
+                "Navigator.prototype.userAgent": 2,
+                "Navigator.prototype.platform": 2
+            },
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [],
+            "responseHashes": [
+                "8c807faffe95ac0f0ba9547c194d59c3980426983e65fd4174a533eae7fdb03d"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "radiofrance.fr",
+                "www.santemagazine.fr"
+            ]
+        },
+        {
+            "rule": "batch\\.com\\/manifest\\.json",
             "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
@@ -27,14 +53,70 @@
             "prevalence": 0.000202,
             "cnames": [],
             "responseHashes": [
-                "fc981676a63b00de114bc2be2355949000d692aa41e16689e2fccde28c3c2bd5"
+                "19314e671e8dd9048ad3dbcaeb9038bda5015bb36b475795d607a5517541c91e"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "radiofrance.fr",
+                "www.santemagazine.fr"
+            ]
+        },
+        {
+            "rule": "batch\\.com\\/4\\.4\\.1\\/sdk\\.min\\.js",
+            "cookies": 0,
+            "fingerprinting": 2,
+            "subdomains": [
+                "via"
+            ],
+            "apis": {
+                "window.localStorage": 2,
+                "Navigator.prototype.userAgent": 2,
+                "Navigator.prototype.platform": 2,
+                "Navigator.prototype.language": 2,
+                "Intl.DateTimeFormat.prototype.resolvedOptions": 2,
+                "window.indexedDB": 2,
+                "Navigator.prototype.permissions": 2,
+                "Notification.permission": 2,
+                "window.sessionStorage": 2,
+                "Date.prototype.getTimezoneOffset": 2
+            },
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [],
+            "responseHashes": [
+                "b021e4f9c098ca881ccc5783401011433010e23cc55de65202ed3102f24dfa8e"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "radiofrance.fr",
+                "www.santemagazine.fr"
+            ]
+        },
+        {
+            "rule": "batch\\.com\\/v4\\/worker\\.min\\.js",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "via"
+            ],
+            "apis": {},
+            "sites": 3,
+            "prevalence": 0.000303,
+            "cnames": [],
+            "responseHashes": [
+                "7c56a62d16d53bd6cbded856450b41d0ae8bc9be5da96edbcf78092f5b547f1c"
             ],
             "type": "Other",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "radiofrance.fr",
-                "www.rfi.fr"
+                "www.rfi.fr",
+                "www.santemagazine.fr"
             ]
         }
     ],
@@ -48,11 +130,13 @@
         }
     ],
     "types": {
-        "Other": 2
+        "Script": 4,
+        "Fetch": 2,
+        "Other": 3
     },
     "nameservers": [
-        "ns-964.awsdns-56.net",
         "ns-11.awsdns-01.com",
+        "ns-964.awsdns-56.net",
         "ns-1823.awsdns-35.co.uk",
         "ns-1215.awsdns-23.org"
     ]

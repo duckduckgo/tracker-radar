@@ -9,19 +9,24 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.0000961,
-    "sites": 14,
+    "prevalence": 0.000103,
+    "sites": 15,
     "subdomains": [
+        "jssocdn",
         "etusapi",
-        "geoapi",
-        "toiassets",
+        "etmarketsapis",
         "agi-static",
-        "toidev"
+        "toiassets",
+        "geoapi"
     ],
     "cnames": [
         {
             "original": "agi-static.indiatimes.com",
             "resolved": "agi-static.indiatimes.com.edgekey.net"
+        },
+        {
+            "original": "etmarketsapis.indiatimes.com",
+            "resolved": "etmarketsapis.indiatimes.com.edgekey.net"
         },
         {
             "original": "etusapi.indiatimes.com",
@@ -32,16 +37,43 @@
             "resolved": "geoapi.indiatimes.com.edgekey.net"
         },
         {
-            "original": "toiassets.indiatimes.com",
-            "resolved": "toiassets.indiatimes.com.edgekey.net"
+            "original": "jssocdn.indiatimes.com",
+            "resolved": "jssocdn.indiatimes.com.edgekey.net"
         },
         {
-            "original": "toidev.indiatimes.com",
-            "resolved": "toidev.indiatimes.com.edgekey.net"
+            "original": "toiassets.indiatimes.com",
+            "resolved": "toiassets.indiatimes.com.edgekey.net"
         }
     ],
-    "fingerprinting": 2,
+    "fingerprinting": 1,
     "resources": [
+        {
+            "rule": "indiatimes\\.com\\.edgekey\\.net\\/crosswalk\\/59\\/widget\\/crosswalk\\.js",
+            "cookies": 0.0000137,
+            "fingerprinting": 1,
+            "subdomains": [
+                "jssocdn"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [
+                {
+                    "original": "jssocdn.indiatimes.com",
+                    "resolved": "jssocdn.indiatimes.com.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "5afc7bf763ec1c01d132537d1e6d6893ec24f612c32f79d894a34f56fd62135c"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "indiatimes.com",
+                "economictimes.indiatimes.com"
+            ]
+        },
         {
             "rule": "indiatimes\\.com\\.edgekey\\.net\\/us-stocks\\/us-intraday-stats",
             "cookies": 0,
@@ -83,7 +115,9 @@
                     "resolved": "etusapi.indiatimes.com.edgekey.net"
                 }
             ],
-            "responseHashes": [],
+            "responseHashes": [
+                "062d031779c011ab46e26dc2a7655fd5241196ef297a3e0dc5fe6e923bb20d5b"
+            ],
             "type": "Fetch",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
@@ -93,8 +127,115 @@
             ]
         },
         {
+            "rule": "indiatimes\\.com\\.edgekey\\.net\\/ET_Stats\\/getMarketBand",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "etmarketsapis"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [
+                {
+                    "original": "etmarketsapis.indiatimes.com",
+                    "resolved": "etmarketsapis.indiatimes.com.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "0318f03378fab466f92eddfd5abd691c0fd9f9168841e840e1acc52f976c62c3"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "indiatimes.com",
+                "economictimes.indiatimes.com"
+            ]
+        },
+        {
+            "rule": "indiatimes\\.com\\.edgekey\\.net\\/cms-common\\/ibeat\\.min\\.js",
+            "cookies": 0.0000343,
+            "fingerprinting": 1,
+            "subdomains": [
+                "agi-static"
+            ],
+            "apis": {},
+            "sites": 5,
+            "prevalence": 0.0000343,
+            "cnames": [
+                {
+                    "original": "agi-static.indiatimes.com",
+                    "resolved": "agi-static.indiatimes.com.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "3fb212185b46ba70b9b44a6e1181de0c3b325f407ec5505596d72bd611d74531"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "indiatimes.com",
+                "gadgetsnow.indiatimes.com",
+                "navbharattimes.indiatimes.com",
+                "sportsrant.indiatimes.com",
+                "www.indiatimes.com"
+            ]
+        },
+        {
+            "rule": "indiatimes\\.com\\.edgekey\\.net\\/affiliates\\/sdk\\/v1\\.js",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "toiassets"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [
+                {
+                    "original": "toiassets.indiatimes.com",
+                    "resolved": "toiassets.indiatimes.com.edgekey.net"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "indiatimes.com",
+                "gadgetsnow.indiatimes.com"
+            ]
+        },
+        {
+            "rule": "indiatimes\\.com\\.edgekey\\.net\\/affiliates\\/sdk\\/v2\\.js",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "toiassets"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [
+                {
+                    "original": "toiassets.indiatimes.com",
+                    "resolved": "toiassets.indiatimes.com.edgekey.net"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "indiatimes.com",
+                "gadgetsnow.indiatimes.com"
+            ]
+        },
+        {
             "rule": "indiatimes\\.com\\.edgekey\\.net\\/",
-            "cookies": 0.0000137,
+            "cookies": 0.0000206,
             "fingerprinting": 0,
             "subdomains": [
                 "geoapi"
@@ -115,145 +256,46 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "indiatimes.com",
+                "timesofindia.com",
                 "m.timesofindia.com",
                 "navbharattimes.indiatimes.com",
-                "poprant.indiatimes.com",
+                "recipes.timesofindia.com",
                 "sportsrant.indiatimes.com",
                 "timesofindia.indiatimes.com",
                 "www.indiatimes.com",
                 "www.mensxp.com"
             ]
-        },
-        {
-            "rule": "indiatimes\\.com\\.edgekey\\.net\\/affiliates\\/sdk\\/v2\\.js",
-            "cookies": 0,
-            "fingerprinting": 1,
-            "subdomains": [
-                "toiassets"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.0000137,
-            "cnames": [
-                {
-                    "original": "toiassets.indiatimes.com",
-                    "resolved": "toiassets.indiatimes.com.edgekey.net"
-                }
-            ],
-            "responseHashes": [
-                "cde860464b6e8d7d64aa5cb7797ba9f953097005eb9601e1ca8c8b18e537a139"
-            ],
-            "type": "Script",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "indiatimes.com",
-                "gadgetsnow.indiatimes.com"
-            ]
-        },
-        {
-            "rule": "indiatimes\\.com\\.edgekey\\.net\\/cms-common\\/ibeat\\.min\\.js",
-            "cookies": 0.000048,
-            "fingerprinting": 1,
-            "subdomains": [
-                "agi-static"
-            ],
-            "apis": {},
-            "sites": 8,
-            "prevalence": 0.0000549,
-            "cnames": [
-                {
-                    "original": "agi-static.indiatimes.com",
-                    "resolved": "agi-static.indiatimes.com.edgekey.net"
-                }
-            ],
-            "responseHashes": [
-                "3fb212185b46ba70b9b44a6e1181de0c3b325f407ec5505596d72bd611d74531"
-            ],
-            "type": "Script",
-            "firstPartyCookies": {
-                "_iibeat_session": {
-                    "ttl": 15768003,
-                    "length": 36,
-                    "prevalence": 0.000006861487158726783,
-                    "uniqueness": 1
-                },
-                "_iibeat_vt": {
-                    "ttl": 2592003,
-                    "length": 8,
-                    "prevalence": 0.000006861487158726783,
-                    "uniqueness": 1
-                }
-            },
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "indiatimes.com",
-                "gadgetsnow.indiatimes.com",
-                "m.timesofindia.com",
-                "navbharattimes.indiatimes.com",
-                "poprant.indiatimes.com",
-                "sportsrant.indiatimes.com",
-                "timesofindia.indiatimes.com",
-                "www.indiatimes.com"
-            ]
-        },
-        {
-            "rule": "indiatimes\\.com\\.edgekey\\.net\\/feeds\\/usweb_navigation_feed_spadata\\.cms",
-            "cookies": 0,
-            "fingerprinting": 0,
-            "subdomains": [
-                "toidev"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.0000137,
-            "cnames": [
-                {
-                    "original": "toidev.indiatimes.com",
-                    "resolved": "toidev.indiatimes.com.edgekey.net"
-                }
-            ],
-            "responseHashes": [],
-            "type": "XHR",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "indiatimes.com",
-                "timesofindia.indiatimes.com"
-            ]
         }
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.0000755,
+    "cookies": 0.0000892,
     "topInitiators": [
         {
-            "domain": "first party",
-            "prevalence": 0.3333333333333333
+            "domain": "etimg.com",
+            "prevalence": 0.56
         },
         {
             "domain": "gadgetsnow.com",
-            "prevalence": 0.23809523809523808
+            "prevalence": 0.16
         },
         {
-            "domain": "etimg.com",
-            "prevalence": 0.19047619047619047
+            "domain": "first party",
+            "prevalence": 0.12
         },
         {
-            "domain": "toiimg.com",
-            "prevalence": 0.19047619047619047
+            "domain": "storage.googleapis.com",
+            "prevalence": 0.08
         },
         {
             "domain": "doubleclick.net",
-            "prevalence": 0.047619047619047616
+            "prevalence": 0.08
         }
     ],
     "types": {
+        "Script": 19,
         "Preflight": 2,
-        "Fetch": 2,
-        "Script": 18,
-        "XHR": 2
+        "Fetch": 4
     },
     "nameservers": []
 }

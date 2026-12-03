@@ -9,12 +9,17 @@
     "source": [
         "DuckDuckGo-FR"
     ],
-    "prevalence": 0.000202,
-    "sites": 2,
+    "prevalence": 0.000403,
+    "sites": 4,
     "subdomains": [
+        "accounts-mig-nlb-53e972d0ddb7b052",
         "k8s-opstest-apisixga-ffd5932408-71111629e4aa4dd8"
     ],
     "cnames": [
+        {
+            "original": "accounts.ea.com",
+            "resolved": "accounts-mig-nlb-53e972d0ddb7b052.elb.us-east-1.amazonaws.com"
+        },
         {
             "original": "tracking.shopcider.com",
             "resolved": "k8s-opstest-apisixga-ffd5932408-71111629e4aa4dd8.elb.us-east-1.amazonaws.com"
@@ -22,6 +27,31 @@
     ],
     "fingerprinting": 0,
     "resources": [
+        {
+            "rule": "elb\\.us-east-1\\.amazonaws\\.com\\/connect\\/auth",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "accounts-mig-nlb-53e972d0ddb7b052"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "accounts.ea.com",
+                    "resolved": "accounts-mig-nlb-53e972d0ddb7b052.elb.us-east-1.amazonaws.com"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Document",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "ea.com",
+                "www.ea.com"
+            ]
+        },
         {
             "rule": "elb\\.us-east-1\\.amazonaws\\.com\\/ms\\/analysis\\/v1\\/reportPoint",
             "cookies": 0,
@@ -87,13 +117,14 @@
         }
     ],
     "types": {
+        "Document": 2,
         "Preflight": 2,
         "Ping": 2
     },
     "nameservers": [
-        "ns-1286.awsdns-32.org",
         "ns-1826.awsdns-36.co.uk",
-        "ns-281.awsdns-35.com",
-        "ns-844.awsdns-41.net"
+        "ns-1286.awsdns-32.org",
+        "ns-844.awsdns-41.net",
+        "ns-281.awsdns-35.com"
     ]
 }

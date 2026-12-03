@@ -11,10 +11,11 @@
     "sites": 2,
     "subdomains": [
         "privacy",
-        "fides"
+        "fides",
+        "rum"
     ],
     "cnames": [],
-    "fingerprinting": 1,
+    "fingerprinting": 2,
     "resources": [
         {
             "rule": "condenastdigital\\.com\\/fides\\.js",
@@ -31,7 +32,7 @@
             "prevalence": 0.000202,
             "cnames": [],
             "responseHashes": [
-                "9cd4669641208cd0218f1ce5776f5afe07bababce6288d21c3c0523f084790b1"
+                "db4806b4001b1bd4aa4f4626ee321b948e0f68d63e5d7b94c641873bd2df62d3"
             ],
             "type": "Script",
             "firstPartyCookies": {},
@@ -73,7 +74,29 @@
             "prevalence": 0.000202,
             "cnames": [],
             "responseHashes": [
-                "cd105c79e8a740e2dcf705cacab3140f69e5fe71d400b163541f67a34e22d7ac"
+                "0b2fe462919b0686df24efac94e9d395dae95be4428f57ace590d2e18fc55a06"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "gq-magazine.co.uk",
+                "www.vogue.co.uk"
+            ]
+        },
+        {
+            "rule": "condenastdigital\\.com\\/api\\/v1\\/notices-served",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "fides"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [],
+            "responseHashes": [
+                "7fd07b3ea8e8a89c13c891b080f1470c1e0fe490446d5fb64f0bdeb3fd2610bb"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -104,20 +127,63 @@
             ]
         },
         {
-            "rule": "condenastdigital\\.com\\/api\\/v1\\/notices-served",
+            "rule": "condenastdigital\\.com\\/client\\/boomerang-1\\.0\\.c0cbec6da22c38733fef2a494104b4816b956fea\\.min\\.js",
+            "cookies": 0,
+            "fingerprinting": 2,
+            "subdomains": [
+                "rum"
+            ],
+            "apis": {
+                "Date.prototype.getTime": 2,
+                "PerformanceTiming.prototype.navigationStart": 2,
+                "window.localStorage": 2,
+                "Document.cookie getter": 2,
+                "window.sessionStorage": 2,
+                "Performance.prototype.memory": 2,
+                "window.innerHeight": 2,
+                "window.innerWidth": 2,
+                "NavigatorUAData.prototype.platform": 2,
+                "Navigator.prototype.vendor": 2,
+                "Screen.prototype.width": 2,
+                "Screen.prototype.height": 2,
+                "Screen.prototype.colorDepth": 2,
+                "Screen.prototype.pixelDepth": 2,
+                "Screen.prototype.orientation": 2,
+                "window.devicePixelRatio": 2,
+                "Navigator.prototype.hardwareConcurrency": 2,
+                "Navigator.prototype.maxTouchPoints": 2,
+                "Navigator.prototype.connection": 2,
+                "Navigator.prototype.deviceMemory": 2
+            },
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [],
+            "responseHashes": [
+                "ddf76bbfa72e75aa6589e40a74157a9910fdc534e96200648831fdf118a405c4"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "gq-magazine.co.uk",
+                "www.vogue.co.uk"
+            ]
+        },
+        {
+            "rule": "condenastdigital\\.com\\/beacon",
             "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
-                "fides"
+                "rum"
             ],
             "apis": {},
             "sites": 2,
             "prevalence": 0.000202,
             "cnames": [],
             "responseHashes": [
-                "bd36a596761bd0c58786cf64653d93c5270bc41ea40a451d0a368d0bb23a9bc7"
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
             ],
-            "type": "Fetch",
+            "type": "Ping",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
@@ -136,14 +202,15 @@
         }
     ],
     "types": {
-        "Script": 2,
+        "Script": 4,
         "Preflight": 4,
-        "Fetch": 4
+        "Fetch": 4,
+        "Ping": 2
     },
     "nameservers": [
         "ns-1116.awsdns-11.org",
         "ns-1935.awsdns-49.co.uk",
-        "ns-28.awsdns-03.com",
-        "ns-836.awsdns-40.net"
+        "ns-836.awsdns-40.net",
+        "ns-28.awsdns-03.com"
     ]
 }

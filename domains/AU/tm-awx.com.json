@@ -7,34 +7,67 @@
     "source": [
         "DuckDuckGo-AU"
     ],
-    "prevalence": 0.000301,
+    "prevalence": 0.000302,
     "sites": 3,
     "subdomains": [
-        "feliz-web.data"
+        "feliz-web-netro.data",
+        "feliz.data"
     ],
     "cnames": [],
-    "fingerprinting": 0,
+    "fingerprinting": 1,
     "resources": [
         {
-            "rule": "tm-awx\\.com\\/smile-web\\.min\\.js",
+            "rule": "tm-awx\\.com\\/netro-web\\.min\\.js",
+            "cookies": 0,
+            "fingerprinting": 2,
+            "subdomains": [
+                "feliz-web-netro.data"
+            ],
+            "apis": {
+                "Navigator.prototype.webdriver": 1,
+                "Navigator.prototype.userAgent": 1,
+                "window.localStorage": 1,
+                "Date.prototype.getTime": 1,
+                "Screen.prototype.height": 1,
+                "Screen.prototype.width": 1,
+                "window.sessionStorage": 1,
+                "window.innerHeight": 1,
+                "window.innerWidth": 1
+            },
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [
+                "ee74a9bb0e08ca50028cbdf8f63a3f1e207263a703845120ffeaf031921728a7"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "express.co.uk",
+                "www.the-express.com"
+            ]
+        },
+        {
+            "rule": "tm-awx\\.com\\/netro-web\\/batch",
             "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
-                "feliz-web.data"
+                "feliz.data"
             ],
             "apis": {},
             "sites": 2,
             "prevalence": 0.000201,
             "cnames": [],
             "responseHashes": [
-                "21417e8f13625f4fdb61e929b4831a87eb3ab8e085e0f6f55af6c64f945828cb"
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
             ],
-            "type": "Script",
+            "type": "XHR",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "dailystar.co.uk",
-                "www.themirror.com"
+                "the-express.com",
+                "www.the-express.com"
             ]
         }
     ],
@@ -48,12 +81,13 @@
         }
     ],
     "types": {
-        "Script": 2
+        "Script": 2,
+        "XHR": 2
     },
     "nameservers": [
+        "ns-751.awsdns-29.net",
         "ns-1497.awsdns-59.org",
         "ns-1654.awsdns-14.co.uk",
-        "ns-288.awsdns-36.com",
-        "ns-751.awsdns-29.net"
+        "ns-288.awsdns-36.com"
     ]
 }

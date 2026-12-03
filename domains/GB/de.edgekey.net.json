@@ -9,19 +9,136 @@
     "source": [
         "DuckDuckGo-GB"
     ],
-    "prevalence": 0.000402,
-    "sites": 4,
+    "prevalence": 0.000503,
+    "sites": 5,
     "subdomains": [
+        "accounts.bahn",
+        "img.ui-portal",
+        "js.ui-portal",
         "ssl.zdf"
     ],
     "cnames": [
         {
+            "original": "accounts.bahn.de",
+            "resolved": "accounts.bahn.de.edgekey.net"
+        },
+        {
             "original": "api.zdf.de",
             "resolved": "ssl.zdf.de.edgekey.net"
+        },
+        {
+            "original": "img.ui-portal.de",
+            "resolved": "img.ui-portal.de.edgekey.net"
+        },
+        {
+            "original": "js.ui-portal.de",
+            "resolved": "js.ui-portal.de.edgekey.net"
         }
     ],
-    "fingerprinting": 2,
+    "fingerprinting": 1,
     "resources": [
+        {
+            "rule": "de\\.edgekey\\.net\\/auth\\/realms\\/db\\/protocol\\/openid-connect\\/auth",
+            "cookies": 0.000201,
+            "fingerprinting": 0,
+            "subdomains": [
+                "accounts.bahn"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "accounts.bahn.de",
+                    "resolved": "accounts.bahn.de.edgekey.net"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Document",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "bahn.de",
+                "www.bahn.de"
+            ]
+        },
+        {
+            "rule": "de\\.edgekey\\.net\\/pos-cdn\\/tracklib\\/4\\.3\\.0\\/tracklib\\.min\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "img.ui-portal"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "img.ui-portal.de",
+                    "resolved": "img.ui-portal.de.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "40a6f6526afea19db42dcf345249915ccacc710ee6c97091d5d6285b5f90ead3"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "mail.com",
+                "www.mail.com"
+            ]
+        },
+        {
+            "rule": "de\\.edgekey\\.net\\/netid\\/cmp\\/mailint\\/release\\/v1\\/mailcom\\/app\\.css",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "js.ui-portal"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "js.ui-portal.de",
+                    "resolved": "js.ui-portal.de.edgekey.net"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Stylesheet",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "mail.com",
+                "www.mail.com"
+            ]
+        },
+        {
+            "rule": "de\\.edgekey\\.net\\/netid\\/cmp\\/mailint\\/release\\/v1\\/mailcom\\/app\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "js.ui-portal"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "js.ui-portal.de",
+                    "resolved": "js.ui-portal.de.edgekey.net"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "mail.com",
+                "www.mail.com"
+            ]
+        },
         {
             "rule": "de\\.edgekey\\.net\\/graphql",
             "cookies": 0,
@@ -39,7 +156,7 @@
                 }
             ],
             "responseHashes": [
-                "1841fcda74ca6651999a74da2628aa3f046f309c8df074de72928eecc1675ab5"
+                "bc1ba9f734d9f1a51380aca15025a8676aec7927937255efbf743ee63e10331c"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -77,18 +194,21 @@
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.0001,
+    "cookies": 0.000201,
     "topInitiators": [
         {
-            "domain": "uicdn.com",
-            "prevalence": 0.625
+            "domain": "first party",
+            "prevalence": 0.7272727272727273
         },
         {
-            "domain": "first party",
-            "prevalence": 0.375
+            "domain": "uicdn.com",
+            "prevalence": 0.2727272727272727
         }
     ],
     "types": {
+        "Document": 2,
+        "Script": 4,
+        "Stylesheet": 2,
         "Fetch": 2,
         "Preflight": 2
     },

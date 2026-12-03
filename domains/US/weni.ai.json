@@ -4,13 +4,14 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.0000274,
-    "sites": 4,
+    "prevalence": 0.000048,
+    "sites": 7,
     "subdomains": [
-        "cdn.cloud"
+        "cdn.cloud",
+        "websocket"
     ],
     "cnames": [],
-    "fingerprinting": 1,
+    "fingerprinting": 2,
     "resources": [
         {
             "rule": "weni\\.ai\\/agentic-cx\\.js",
@@ -20,22 +21,70 @@
                 "cdn.cloud"
             ],
             "apis": {
-                "window.localStorage": 3
+                "window.localStorage": 5,
+                "Document.cookie getter": 4
             },
-            "sites": 4,
-            "prevalence": 0.0000274,
+            "sites": 5,
+            "prevalence": 0.0000343,
             "cnames": [],
             "responseHashes": [
-                "3c23d345fe2a8ede5e229fb12fff89e1900d49da6e599cf5898346e89cecfe89"
+                "43e38d5131c3ad6449ee5420ed8f4c8ab97f4e3f5947891285b8c56b5670e531"
             ],
             "type": "Script",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "hmart.com",
+                "bash.com",
+                "loja.electrolux.com.br",
+                "www.chedraui.com.mx",
                 "www.hmart.com",
-                "www.paguemenos.com.br",
-                "www.worldwidegolfshops.com"
+                "www.paguemenos.com.br"
+            ]
+        },
+        {
+            "rule": "weni\\.ai\\/v3\\/webchat-latest\\.umd\\.js",
+            "cookies": 0,
+            "fingerprinting": 2,
+            "subdomains": [
+                "cdn.cloud"
+            ],
+            "apis": {
+                "window.sessionStorage": 1,
+                "Navigator.prototype.mediaDevices": 2,
+                "window.localStorage": 2
+            },
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "e19661be0d8931f91572ad1a408a3175d9b19c668c5d243a87d5866ae7ea1ee4"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "electrolux.com.br",
+                "www.brastemp.com.br"
+            ]
+        },
+        {
+            "rule": "weni\\.ai\\/ws",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "websocket"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [],
+            "type": "WebSocket",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "electrolux.com.br",
+                "www.chedraui.com.mx"
             ]
         },
         {
@@ -89,14 +138,19 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 1
+            "prevalence": 0.75
+        },
+        {
+            "domain": "storage.googleapis.com",
+            "prevalence": 0.25
         }
     ],
     "types": {
-        "Script": 8
+        "Script": 11,
+        "WebSocket": 2
     },
     "nameservers": [
-        "ishaan.ns.cloudflare.com",
-        "karsyn.ns.cloudflare.com"
+        "karsyn.ns.cloudflare.com",
+        "ishaan.ns.cloudflare.com"
     ]
 }

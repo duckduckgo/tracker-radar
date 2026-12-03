@@ -4,14 +4,15 @@
     "source": [
         "DuckDuckGo-NO"
     ],
-    "prevalence": 0.000201,
-    "sites": 2,
+    "prevalence": 0.000302,
+    "sites": 3,
     "subdomains": [
+        "signal",
         "cname.webapp"
     ],
     "cnames": [
         {
-            "original": "minside.harvestmagazine.no",
+            "original": "minside.manifestmedia.no",
             "resolved": "cname.webapp.subrite.no"
         },
         {
@@ -22,32 +23,27 @@
     "fingerprinting": 1,
     "resources": [
         {
-            "rule": "subrite\\.no\\/api\\/widget",
+            "rule": "subrite\\.no\\/sdk\\/subrite-signal\\.js",
             "cookies": 0,
-            "fingerprinting": 0,
+            "fingerprinting": 1,
             "subdomains": [
-                "cname.webapp"
+                "signal"
             ],
-            "apis": {},
+            "apis": {
+                "window.sessionStorage": 2
+            },
             "sites": 2,
             "prevalence": 0.000201,
-            "cnames": [
-                {
-                    "original": "minside.psykologisk.no",
-                    "resolved": "cname.webapp.subrite.no"
-                },
-                {
-                    "original": "minside.harvestmagazine.no",
-                    "resolved": "cname.webapp.subrite.no"
-                }
+            "cnames": [],
+            "responseHashes": [
+                "a83b8361db12bf942d8017e91dd71df0dbbfb82b97a86235893b115d70985664"
             ],
-            "responseHashes": [],
-            "type": "Preflight",
+            "type": "Script",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "psykologisk.no",
-                "www.harvestmagazine.no"
+                "www.liverpool.no"
             ]
         },
         {
@@ -66,19 +62,48 @@
                     "resolved": "cname.webapp.subrite.no"
                 },
                 {
-                    "original": "minside.harvestmagazine.no",
+                    "original": "minside.manifestmedia.no",
+                    "resolved": "cname.webapp.subrite.no"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Preflight",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "psykologisk.no",
+                "www.manifestmedia.no"
+            ]
+        },
+        {
+            "rule": "subrite\\.no\\/api\\/widget",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "cname.webapp"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "minside.psykologisk.no",
+                    "resolved": "cname.webapp.subrite.no"
+                },
+                {
+                    "original": "minside.manifestmedia.no",
                     "resolved": "cname.webapp.subrite.no"
                 }
             ],
             "responseHashes": [
-                "5ce9ae708529682f1f0de1e431b467f603d1c5ce0806cc6515b8a6d566c8b4d4"
+                "99b193cc4413e292755113f4802a2dab3bf6d0bd619b8809595fcf8bb9ca0ba5"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "psykologisk.no",
-                "www.harvestmagazine.no"
+                "www.manifestmedia.no"
             ]
         }
     ],
@@ -92,11 +117,12 @@
         }
     ],
     "types": {
+        "Script": 2,
         "Preflight": 2,
         "Fetch": 2
     },
     "nameservers": [
-        "nelci.ns.cloudflare.com",
-        "dale.ns.cloudflare.com"
+        "dale.ns.cloudflare.com",
+        "nelci.ns.cloudflare.com"
     ]
 }

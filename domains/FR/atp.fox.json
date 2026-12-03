@@ -7,10 +7,11 @@
     "prevalence": 0.000101,
     "sites": 1,
     "subdomains": [
-        "prod.pyxis"
+        "prod.pyxis",
+        "prod.fennec"
     ],
     "cnames": [],
-    "fingerprinting": 2,
+    "fingerprinting": 3,
     "resources": [
         {
             "rule": "atp\\.fox\\/pyxis\\/submit",
@@ -24,9 +25,37 @@
             "prevalence": 0.000202,
             "cnames": [],
             "responseHashes": [
-                "16fc5c3ad9fb6dc9d75ae2e16085730aa05d8907d0337a3d71691d6d4bf47f1b"
+                "cabf3065cce63f474ca694c4071e39f77bf4cc1358340320329ac69c480bd9a7"
             ],
             "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "foxnews.com",
+                "www.foxnews.com"
+            ]
+        },
+        {
+            "rule": "atp\\.fox\\/js\\/fennec\\.js",
+            "cookies": 0,
+            "fingerprinting": 2,
+            "subdomains": [
+                "prod.fennec"
+            ],
+            "apis": {
+                "Document.cookie getter": 2,
+                "window.localStorage": 2,
+                "Navigator.prototype.userAgent": 2,
+                "window.outerWidth": 2,
+                "window.outerHeight": 2,
+                "window.innerHeight": 2,
+                "window.innerWidth": 2
+            },
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [],
+            "responseHashes": [],
+            "type": "Script",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
@@ -45,16 +74,17 @@
         }
     ],
     "types": {
-        "Fetch": 2
+        "Fetch": 2,
+        "Script": 2
     },
     "nameservers": [
-        "ns01.foxdoua.com",
         "ns01.dns.fox",
-        "ns02.foxdoua.com",
-        "ns04.dns.fox",
-        "ns03.foxdoua.com",
         "ns02.dns.fox",
-        "ns04.foxdoua.com",
-        "ns03.dns.fox"
+        "ns03.dns.fox",
+        "ns04.dns.fox",
+        "ns01.foxdoua.com",
+        "ns02.foxdoua.com",
+        "ns03.foxdoua.com",
+        "ns04.foxdoua.com"
     ]
 }
