@@ -12,12 +12,17 @@
     "prevalence": 0.000404,
     "sites": 4,
     "subdomains": [
-        "cdn"
+        "cdn",
+        "site.api"
     ],
     "cnames": [
         {
             "original": "cdn.espn.com",
             "resolved": "cdn.espn.com.edgesuite.net"
+        },
+        {
+            "original": "site.api.espn.com",
+            "resolved": "site.api.espn.com.edgesuite.net"
         }
     ],
     "fingerprinting": 1,
@@ -44,9 +49,9 @@
             "type": "Script",
             "firstPartyCookies": {
                 "usprivacy": {
-                    "ttl": 31536003,
+                    "ttl": 31536004,
                     "length": 4,
-                    "prevalence": 0.0003028161905723226,
+                    "prevalence": 0.0003026939763898698,
                     "uniqueness": 0.3333333333333333
                 }
             },
@@ -55,6 +60,35 @@
                 "abc.com",
                 "moviesanywhere.com",
                 "www.starwars.com"
+            ]
+        },
+        {
+            "rule": "espn\\.com\\.edgesuite\\.net\\/apis\\/personalized\\/v2\\/scoreboard\\/header",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "site.api"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "site.api.espn.com",
+                    "resolved": "site.api.espn.com.edgesuite.net"
+                }
+            ],
+            "responseHashes": [
+                "3066e3635dd29200a0d486f50ecaeb0c71796ef6c1af917d02d9a98c447b710d"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {
+                "userZip": 0.00020179598425991324
+            },
+            "exampleSites": [
+                "espn.com",
+                "www.espn.com"
             ]
         }
     ],
@@ -70,7 +104,8 @@
         }
     ],
     "types": {
-        "Script": 3
+        "Script": 3,
+        "XHR": 2
     },
     "nameservers": []
 }

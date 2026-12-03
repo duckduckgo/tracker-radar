@@ -9,12 +9,22 @@
     "source": [
         "DuckDuckGo-CA"
     ],
-    "prevalence": 0.000505,
-    "sites": 5,
+    "prevalence": 0.000706,
+    "sites": 7,
     "subdomains": [
-        "cookies.mayoclinic"
+        "cookies.mayoclinic",
+        "assets.mayoclinic",
+        "auth-widgets-prod.weforum"
     ],
     "cnames": [
+        {
+            "original": "assets.mayoclinic.org",
+            "resolved": "assets.mayoclinic.org.edgekey.net"
+        },
+        {
+            "original": "auth-widgets.weforum.org",
+            "resolved": "auth-widgets-prod.weforum.org.edgekey.net"
+        },
         {
             "original": "cookies.mayoclinic.org",
             "resolved": "cookies.mayoclinic.org.edgekey.net"
@@ -24,14 +34,14 @@
     "resources": [
         {
             "rule": "org\\.edgekey\\.net\\/api\\/PreserveCookies",
-            "cookies": 0.000303,
+            "cookies": 0.000404,
             "fingerprinting": 0,
             "subdomains": [
                 "cookies.mayoclinic"
             ],
             "apis": {},
-            "sites": 3,
-            "prevalence": 0.000303,
+            "sites": 4,
+            "prevalence": 0.000404,
             "cnames": [
                 {
                     "original": "cookies.mayoclinic.org",
@@ -39,7 +49,8 @@
                 }
             ],
             "responseHashes": [
-                "8d003924f3ead08a6492005dabcaefbeed5d9ecd6f7369b6f9aa8b6b5378eb62",
+                "3e0e04af7d250fb9375617eb80e0a4f126ae36c31ef4849597a805db06e369a0",
+                "5d80375b4d4f80b0c322f36ce60afb94a8a51040bb0cd5859915d3a5b1194e4e",
                 "62657303739bbf42bef20c5f25d869ced1884ea78c8c3cdde86a0852231def60"
             ],
             "type": "XHR",
@@ -48,6 +59,7 @@
             "exampleSites": [
                 "mayoclinic.org",
                 "mcpress.mayoclinic.org",
+                "newsnetwork.mayoclinic.org",
                 "www.mayoclinic.org"
             ]
         },
@@ -59,8 +71,8 @@
                 "cookies.mayoclinic"
             ],
             "apis": {},
-            "sites": 3,
-            "prevalence": 0.000303,
+            "sites": 4,
+            "prevalence": 0.000404,
             "cnames": [
                 {
                     "original": "cookies.mayoclinic.org",
@@ -74,26 +86,118 @@
             "exampleSites": [
                 "mayoclinic.org",
                 "mcpress.mayoclinic.org",
+                "newsnetwork.mayoclinic.org",
                 "www.mayoclinic.org"
+            ]
+        },
+        {
+            "rule": "org\\.edgekey\\.net\\/content\\/dam\\/cpm-transcend\\/ui\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "assets.mayoclinic"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "assets.mayoclinic.org",
+                    "resolved": "assets.mayoclinic.org.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "2c63d730723f56a5e1127a6712a61884e5cf1921cec027e562c1c4ccc9d0be0a"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "mayoclinic.org",
+                "www.mayoclinichealthsystem.org"
+            ]
+        },
+        {
+            "rule": "org\\.edgekey\\.net\\/content\\/dam\\/cpm-transcend\\/cm\\.css",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "assets.mayoclinic"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "assets.mayoclinic.org",
+                    "resolved": "assets.mayoclinic.org.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "265db88d7cce12e485b693eeccb57ed24bcefe0bfe9b3d2b65bc3afb7ffa4bb7"
+            ],
+            "type": "Stylesheet",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "mayoclinic.org",
+                "www.mayoclinichealthsystem.org"
+            ]
+        },
+        {
+            "rule": "org\\.edgekey\\.net\\/widgets\\/cms\\/latest\\/index\\.umd\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "auth-widgets-prod.weforum"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "auth-widgets.weforum.org",
+                    "resolved": "auth-widgets-prod.weforum.org.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "ebbf66adb22c0b6c291ee1193c22d6c5ba9025b2c318c20321378ea833f7caee"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "weforum.org",
+                "www.weforum.org"
             ]
         }
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.000404,
+    "cookies": 0.000504,
     "topInitiators": [
         {
             "domain": "transcend-cdn.com",
-            "prevalence": 0.75
+            "prevalence": 0.625
+        },
+        {
+            "domain": "ensighten.com",
+            "prevalence": 0.125
         },
         {
             "domain": "cookielaw.org",
-            "prevalence": 0.25
+            "prevalence": 0.125
+        },
+        {
+            "domain": "cookiebot.com",
+            "prevalence": 0.125
         }
     ],
     "types": {
-        "XHR": 3,
-        "Preflight": 3
+        "XHR": 4,
+        "Preflight": 4,
+        "Script": 4,
+        "Stylesheet": 2
     },
     "nameservers": []
 }

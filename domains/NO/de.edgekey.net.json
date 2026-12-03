@@ -9,25 +9,21 @@
     "source": [
         "DuckDuckGo-NO"
     ],
-    "prevalence": 0.00191,
-    "sites": 19,
+    "prevalence": 0.00211,
+    "sites": 21,
     "subdomains": [
-        "accounts.bahn",
         "static.classistatic",
         "img.ui-portal",
         "js.ui-portal",
         "asl.api.aldi-sued",
         "cdn.ing",
-        "gateway.kleinanzeigen",
         "server.sgtm-legacy.kleinanzeigen",
-        "sourcepoint.rtl2",
+        "gateway.kleinanzeigen",
+        "sso.sportschau",
+        "sso.tagesschau",
         "ssl.zdf"
     ],
     "cnames": [
-        {
-            "original": "accounts.bahn.de",
-            "resolved": "accounts.bahn.de.edgekey.net"
-        },
         {
             "original": "api.zdf.de",
             "resolved": "ssl.zdf.de.edgekey.net"
@@ -57,8 +53,12 @@
             "resolved": "server.sgtm-legacy.kleinanzeigen.de.edgekey.net"
         },
         {
-            "original": "sourcepoint.rtl2.de",
-            "resolved": "sourcepoint.rtl2.de.edgekey.net"
+            "original": "sso.sportschau.de",
+            "resolved": "sso.sportschau.de.edgekey.net"
+        },
+        {
+            "original": "sso.tagesschau.de",
+            "resolved": "sso.tagesschau.de.edgekey.net"
         },
         {
             "original": "static.classistatic.de",
@@ -67,31 +67,6 @@
     ],
     "fingerprinting": 2,
     "resources": [
-        {
-            "rule": "de\\.edgekey\\.net\\/auth\\/realms\\/db\\/protocol\\/openid-connect\\/auth",
-            "cookies": 0.000201,
-            "fingerprinting": 0,
-            "subdomains": [
-                "accounts.bahn"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
-            "cnames": [
-                {
-                    "original": "accounts.bahn.de",
-                    "resolved": "accounts.bahn.de.edgekey.net"
-                }
-            ],
-            "responseHashes": [],
-            "type": "Document",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "bahn.de",
-                "www.bahn.de"
-            ]
-        },
         {
             "rule": "de\\.edgekey\\.net\\/static\\/graphics\\/logo\\/logo-light-de-2x-v1\\.webp",
             "cookies": 0,
@@ -255,13 +230,13 @@
         {
             "rule": "de\\.edgekey\\.net\\/pos-cdn\\/tracklib\\/4\\.3\\.0\\/tracklib\\.min\\.js",
             "cookies": 0,
-            "fingerprinting": 1,
+            "fingerprinting": 2,
             "subdomains": [
                 "img.ui-portal"
             ],
             "apis": {},
             "sites": 3,
-            "prevalence": 0.000301,
+            "prevalence": 0.000302,
             "cnames": [
                 {
                     "original": "img.ui-portal.de",
@@ -288,8 +263,8 @@
                 "js.ui-portal"
             ],
             "apis": {},
-            "sites": 3,
-            "prevalence": 0.000301,
+            "sites": 2,
+            "prevalence": 0.000201,
             "cnames": [
                 {
                     "original": "js.ui-portal.de",
@@ -297,47 +272,18 @@
                 }
             ],
             "responseHashes": [
-                "2c5a22ee0620a495ce2c8dda2349010742bfe35d270035930abaa1efd7d7ea80"
+                "c6cbfa6875a3938b050a3ea5017a0df15383201ca48324785f87161e157c93bb"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "web.de",
-                "www.gmx.net",
-                "www.mail.com"
+                "www.gmx.net"
             ]
         },
         {
             "rule": "de\\.edgekey\\.net\\/netid\\/cmp\\/config\\/default\\/custom-vendors\\.json",
-            "cookies": 0,
-            "fingerprinting": 0,
-            "subdomains": [
-                "js.ui-portal"
-            ],
-            "apis": {},
-            "sites": 3,
-            "prevalence": 0.000301,
-            "cnames": [
-                {
-                    "original": "js.ui-portal.de",
-                    "resolved": "js.ui-portal.de.edgekey.net"
-                }
-            ],
-            "responseHashes": [
-                "336a4536696e0633aba02822840a70c97ac5e7c1fbcd6648628ec5b0c14dd937"
-            ],
-            "type": "Fetch",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "web.de",
-                "www.gmx.net",
-                "www.mail.com"
-            ]
-        },
-        {
-            "rule": "de\\.edgekey\\.net\\/netid\\/consensu\\/v3\\/latest\\/vendor-list\\.json",
             "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
@@ -353,14 +299,69 @@
                 }
             ],
             "responseHashes": [
-                "c11e919a25ec72e00e380ab38c7396b2fa6fcc33997287dbfa863278ef79f726"
+                "92ed93eac2138ce139d0bdb942ec1d724385d913021aefdb4b01c9a7e4728103"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "web.de",
+                "www.gmx.net"
+            ]
+        },
+        {
+            "rule": "de\\.edgekey\\.net\\/netid\\/consensu\\/v3\\/latest\\/vendor-list\\.json",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "js.ui-portal"
+            ],
+            "apis": {},
+            "sites": 3,
+            "prevalence": 0.000302,
+            "cnames": [
+                {
+                    "original": "js.ui-portal.de",
+                    "resolved": "js.ui-portal.de.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "cdb1026586b226635760507b516a5f62e6d559f111ff20dfcbdce28ff496b2a0"
             ],
             "type": "XHR",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "web.de",
+                "www.gmx.net",
                 "www.mail.com"
+            ]
+        },
+        {
+            "rule": "de\\.edgekey\\.net\\/netid\\/consensu\\/v3\\/latest\\/purposes-de\\.json",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "js.ui-portal"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "js.ui-portal.de",
+                    "resolved": "js.ui-portal.de.edgekey.net"
+                }
+            ],
+            "responseHashes": [
+                "18b51ec5526a40bd99168231e6425ebf87fbc49965e1f022b2970978c18314d3"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "web.de",
+                "www.gmx.net"
             ]
         },
         {
@@ -379,13 +380,15 @@
                     "resolved": "js.ui-portal.de.edgekey.net"
                 }
             ],
-            "responseHashes": [],
+            "responseHashes": [
+                "bb930e674501a8a860a5fe90d82b52ae5f977eced410ad4cb76cea7dfaf22a2c"
+            ],
             "type": "Image",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "web.de",
-                "www.mail.com"
+                "www.gmx.net"
             ]
         },
         {
@@ -405,7 +408,7 @@
                 }
             ],
             "responseHashes": [
-                "f91b29f19ec34e9fd26bb1c756e1735b019eea4ed4c5485652c205772b9b9a9c"
+                "a80994276617624ef647da07189b95d3125ac4c8c2552bb0b1dfa8047c3fe2d1"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -432,7 +435,7 @@
                 }
             ],
             "responseHashes": [
-                "066deb8a07746be33714da4fe7ae385ef823ca8f033351b7963ae3b44f488414"
+                "abe9fbe1b542999d52876eeedf121dbd4e32d3acb4517cd2180eaf21c56e81d8"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -470,56 +473,6 @@
             ]
         },
         {
-            "rule": "de\\.edgekey\\.net\\/liberty\\/reporting\\/liberty-metrics\\/ad-requests",
-            "cookies": 0.000201,
-            "fingerprinting": 0,
-            "subdomains": [
-                "gateway.kleinanzeigen"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
-            "cnames": [
-                {
-                    "original": "gateway.kleinanzeigen.de",
-                    "resolved": "gateway.kleinanzeigen.de.edgekey.net"
-                }
-            ],
-            "responseHashes": [],
-            "type": "Fetch",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "kleinanzeigen.de",
-                "www.kleinanzeigen.de"
-            ]
-        },
-        {
-            "rule": "de\\.edgekey\\.net\\/liberty\\/reporting\\/liberty-metrics\\/ad-requests",
-            "cookies": 0,
-            "fingerprinting": 0,
-            "subdomains": [
-                "gateway.kleinanzeigen"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
-            "cnames": [
-                {
-                    "original": "gateway.kleinanzeigen.de",
-                    "resolved": "gateway.kleinanzeigen.de.edgekey.net"
-                }
-            ],
-            "responseHashes": [],
-            "type": "Preflight",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "kleinanzeigen.de",
-                "www.kleinanzeigen.de"
-            ]
-        },
-        {
             "rule": "de\\.edgekey\\.net\\/g\\/collect",
             "cookies": 0,
             "fingerprinting": 0,
@@ -547,57 +500,58 @@
             ]
         },
         {
-            "rule": "de\\.edgekey\\.net\\/unified\\/wrapperMessagingWithoutDetection\\.js",
+            "rule": "de\\.edgekey\\.net\\/ka-performance-statistics-ingestion-api\\/stat-ingestion\\/v1\\/events",
             "cookies": 0.000201,
-            "fingerprinting": 1,
-            "subdomains": [
-                "sourcepoint.rtl2"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
-            "cnames": [
-                {
-                    "original": "sourcepoint.rtl2.de",
-                    "resolved": "sourcepoint.rtl2.de.edgekey.net"
-                }
-            ],
-            "responseHashes": [
-                "962dbda42beffd76c97893891de825c420df6887423f35a42ba8db70ee1213b3"
-            ],
-            "type": "Script",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "rtl2.de",
-                "www.rtl2.de"
-            ]
-        },
-        {
-            "rule": "de\\.edgekey\\.net\\/consent\\/tcfv2\\/vendor-list\\/categories",
-            "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
-                "sourcepoint.rtl2"
+                "gateway.kleinanzeigen"
             ],
             "apis": {},
             "sites": 2,
             "prevalence": 0.000201,
             "cnames": [
                 {
-                    "original": "sourcepoint.rtl2.de",
-                    "resolved": "sourcepoint.rtl2.de.edgekey.net"
+                    "original": "gateway.kleinanzeigen.de",
+                    "resolved": "gateway.kleinanzeigen.de.edgekey.net"
                 }
             ],
-            "responseHashes": [
-                "60d33b5ba485d25b8020bdaf996ac5e605fab67d78755f4dfd00be7bbf5f6ba6"
-            ],
+            "responseHashes": [],
             "type": "Fetch",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "rtl2.de",
-                "www.rtl2.de"
+                "kleinanzeigen.de",
+                "www.kleinanzeigen.de"
+            ]
+        },
+        {
+            "rule": "de\\.edgekey\\.net\\/sso\\/token",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "sso.sportschau",
+                "sso.tagesschau"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "sso.sportschau.de",
+                    "resolved": "sso.sportschau.de.edgekey.net"
+                },
+                {
+                    "original": "sso.tagesschau.de",
+                    "resolved": "sso.tagesschau.de.edgekey.net"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "sportschau.de",
+                "www.tagesschau.de"
             ]
         },
         {
@@ -617,7 +571,7 @@
                 }
             ],
             "responseHashes": [
-                "0a898cf3e6bf8bdf9900674539b0813dab4050f342cce040073d2f0cc0badaf0"
+                "ca0e5bd6c0f499ab81b6a5e1a0512d7c47badf73ba10a70fff6e229ee0082a75"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -655,29 +609,32 @@
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.000603,
+    "cookies": 0.000503,
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 0.8881987577639752
+            "prevalence": 0.6896551724137931
         },
         {
             "domain": "uicdn.com",
-            "prevalence": 0.09316770186335403
+            "prevalence": 0.2413793103448276
         },
         {
             "domain": "ui-portal.de",
-            "prevalence": 0.018633540372670808
+            "prevalence": 0.05172413793103448
+        },
+        {
+            "domain": "tagcommander.com",
+            "prevalence": 0.017241379310344827
         }
     ],
     "types": {
-        "Document": 2,
         "Image": 6,
         "Font": 4,
-        "Script": 11,
-        "Fetch": 18,
-        "XHR": 2,
-        "Preflight": 4
+        "Script": 9,
+        "Fetch": 16,
+        "XHR": 5,
+        "Preflight": 2
     },
     "nameservers": []
 }
