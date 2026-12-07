@@ -7,14 +7,161 @@
     "source": [
         "DuckDuckGo-FR"
     ],
-    "prevalence": 0.000706,
-    "sites": 7,
+    "prevalence": 0.00111,
+    "sites": 11,
     "subdomains": [
+        "cdn",
+        "cdnwidget",
+        "tracking.aws",
+        "cdn1",
         "api"
     ],
     "cnames": [],
-    "fingerprinting": 0,
+    "fingerprinting": 1,
     "resources": [
+        {
+            "rule": "judge\\.me\\/loader\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "cdn",
+                "cdnwidget"
+            ],
+            "apis": {
+                "window.sessionStorage": 2
+            },
+            "sites": 3,
+            "prevalence": 0.000303,
+            "cnames": [],
+            "responseHashes": [
+                "f25041cce4ab00c7ab49692d55a835719eb899ad88f2ba737ba36672671ee62b"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "xgimi.com",
+                "www.anker.com",
+                "www.eufy.com"
+            ]
+        },
+        {
+            "rule": "judge\\.me\\/widgets\\/track_bulk_events",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "tracking.aws"
+            ],
+            "apis": {},
+            "sites": 5,
+            "prevalence": 0.000504,
+            "cnames": [],
+            "responseHashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "terredefrance.fr",
+                "wearejolies.com",
+                "www.duralex.com",
+                "www.fitnessboutique.fr",
+                "www.lachaiselongue.fr"
+            ]
+        },
+        {
+            "rule": "judge\\.me\\/widget_preloader\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "cdn",
+                "cdnwidget"
+            ],
+            "apis": {
+                "window.sessionStorage": 2
+            },
+            "sites": 3,
+            "prevalence": 0.000303,
+            "cnames": [],
+            "responseHashes": [
+                "64e9ad84a2bfd08dcbe811603797d26d1f188ea7223a4a928f1dcb86db9bcba7"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "anker.com",
+                "www.anker.com",
+                "www.eufy.com"
+            ]
+        },
+        {
+            "rule": "judge\\.me\\/assets\\/installed\\.js",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "cdn1"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [],
+            "responseHashes": [
+                "1825c22a4788253b33e9a6c0ff6f3b4b26c02a32e08e57e04d7063343013c64b"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "anker.com",
+                "www.eufy.com"
+            ]
+        },
+        {
+            "rule": "judge\\.me\\/api\\/widget\\/requests",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "api"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [],
+            "responseHashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "anker.com",
+                "www.eufy.com"
+            ]
+        },
+        {
+            "rule": "judge\\.me\\/widget_v3\\/base\\.css",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "cdnwidget"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [],
+            "responseHashes": [
+                "5833ad53631cde9f829cbf8871ce0550e8f26da3f3eafa405368b46baefc5fd2"
+            ],
+            "type": "Stylesheet",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "anker.com",
+                "www.eufy.com"
+            ]
+        },
         {
             "rule": "judge\\.me\\/api\\/v1\\/widgets\\/product_review",
             "cookies": 0,
@@ -27,7 +174,7 @@
             "prevalence": 0.000202,
             "cnames": [],
             "responseHashes": [
-                "b34ea69c7601bcbc05cd29a533fe4e76340112ff252e914d0ddf347946896f08"
+                "bd42b9e6cb540151c6d49cccfbc239ea5f47ce72da137b9045625a5e769f93ab"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -44,20 +191,27 @@
     "topInitiators": [
         {
             "domain": "shopify.com",
-            "prevalence": 0.8157894736842105
+            "prevalence": 0.5849056603773585
         },
         {
             "domain": "first party",
-            "prevalence": 0.18421052631578946
+            "prevalence": 0.39622641509433965
+        },
+        {
+            "domain": "event-observer-collector.js",
+            "prevalence": 0.018867924528301886
         }
     ],
     "types": {
+        "Script": 8,
+        "XHR": 7,
+        "Stylesheet": 2,
         "Fetch": 2
     },
     "nameservers": [
+        "ns3.dnsimple.com",
         "ns1.dnsimple.com",
         "ns2.dnsimple.com",
-        "ns3.dnsimple.com",
         "ns4.dnsimple.com"
     ]
 }

@@ -9,15 +9,21 @@
     "source": [
         "DuckDuckGo-CA"
     ],
-    "prevalence": 0.000404,
-    "sites": 4,
+    "prevalence": 0.000605,
+    "sites": 6,
     "subdomains": [
         "brothercanadaen.widget",
+        "tclusa.widget",
         "denon.widget",
         "lao-ext.widget",
+        "tclusa",
         "brothercanadaen"
     ],
     "cnames": [
+        {
+            "original": "help.tcl.com",
+            "resolved": "tclusa.custhelp.com"
+        },
         {
             "original": "support.brother.ca",
             "resolved": "brothercanadaen.custhelp.com"
@@ -31,14 +37,15 @@
             "fingerprinting": 1,
             "subdomains": [
                 "brothercanadaen.widget",
+                "tclusa.widget",
                 "denon.widget",
                 "lao-ext.widget"
             ],
             "apis": {
-                "Navigator.prototype.userAgent": 5
+                "Navigator.prototype.userAgent": 6
             },
-            "sites": 5,
-            "prevalence": 0.000505,
+            "sites": 6,
+            "prevalence": 0.000605,
             "cnames": [],
             "responseHashes": [
                 "9a5712d356380aa0a1449496ce889650e6dd72490e6e07b2d3f02b4acc218897"
@@ -49,9 +56,37 @@
             "exampleSites": [
                 "brother.ca",
                 "support.brother.ca",
+                "support.tcl.com",
                 "www.brother.ca",
                 "www.denon.com",
                 "www.legalaid.on.ca"
+            ]
+        },
+        {
+            "rule": "custhelp\\.com\\/euf\\/assets\\/js\\/chat\\.js",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "tclusa"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "help.tcl.com",
+                    "resolved": "tclusa.custhelp.com"
+                }
+            ],
+            "responseHashes": [
+                "72175282b94084324ad2617e091ebcaa90e8fa6872c9187a9dfe55a7bb4e34b8"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "tcl.com",
+                "support.tcl.com"
             ]
         },
         {
@@ -59,15 +94,20 @@
             "cookies": 0,
             "fingerprinting": 1,
             "subdomains": [
+                "tclusa",
                 "brothercanadaen",
                 "denon.widget"
             ],
             "apis": {
-                "Navigator.prototype.userAgent": 1
+                "Navigator.prototype.userAgent": 2
             },
-            "sites": 3,
-            "prevalence": 0.000303,
+            "sites": 4,
+            "prevalence": 0.000404,
             "cnames": [
+                {
+                    "original": "help.tcl.com",
+                    "resolved": "tclusa.custhelp.com"
+                },
                 {
                     "original": "support.brother.ca",
                     "resolved": "brothercanadaen.custhelp.com"
@@ -80,7 +120,8 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "brother.ca",
+                "tcl.com",
+                "support.tcl.com",
                 "www.brother.ca",
                 "www.denon.com"
             ]
@@ -90,19 +131,25 @@
             "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
+                "tclusa",
                 "brothercanadaen",
                 "denon.widget"
             ],
             "apis": {},
-            "sites": 3,
-            "prevalence": 0.000303,
+            "sites": 4,
+            "prevalence": 0.000404,
             "cnames": [
+                {
+                    "original": "help.tcl.com",
+                    "resolved": "tclusa.custhelp.com"
+                },
                 {
                     "original": "support.brother.ca",
                     "resolved": "brothercanadaen.custhelp.com"
                 }
             ],
             "responseHashes": [
+                "7d5c57b436794e28d74676ef05f84f86909dff1c39b945a2f0d30496ae83a5ea",
                 "d9b29fcea82b0dbdb8354e70e1603f52451452bf818a05fbf22d9ced02f29a8d",
                 "4f1b501df74d68fda7f57749eed0ca03ad5191abedc8e43f72ca50f0067ce895"
             ],
@@ -110,7 +157,8 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "brother.ca",
+                "tcl.com",
+                "support.tcl.com",
                 "www.brother.ca",
                 "www.denon.com"
             ]
@@ -121,30 +169,36 @@
         "Support Chat Widget"
     ],
     "performance": {},
-    "cookies": 0.000101,
+    "cookies": 0.000202,
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 0.7
+            "prevalence": 0.35
         },
         {
-            "domain": "oraclecloud.com",
+            "domain": "ajax.googleapis.com",
+            "prevalence": 0.3
+        },
+        {
+            "domain": "transcend-cdn.com",
             "prevalence": 0.2
         },
         {
-            "domain": "mozu.com",
+            "domain": "oraclecloud.com",
             "prevalence": 0.1
+        },
+        {
+            "domain": "mozu.com",
+            "prevalence": 0.05
         }
     ],
     "types": {
-        "Script": 11
+        "Script": 16
     },
     "nameservers": [
-        "ednsac02.rightnowtech.com",
-        "ns3.p201.dns.oraclecloud.net",
-        "ns4.p201.dns.oraclecloud.net",
         "ns1.p201.dns.oraclecloud.net",
-        "ednsac01.rightnowtech.com",
-        "ns2.p201.dns.oraclecloud.net"
+        "ns2.p201.dns.oraclecloud.net",
+        "ns3.p201.dns.oraclecloud.net",
+        "ns4.p201.dns.oraclecloud.net"
     ]
 }

@@ -4,10 +4,11 @@
     "source": [
         "DuckDuckGo-NO"
     ],
-    "prevalence": 0.0001,
-    "sites": 1,
+    "prevalence": 0.000201,
+    "sites": 2,
     "subdomains": [
-        "v3api"
+        "v3api",
+        "websocket"
     ],
     "cnames": [],
     "fingerprinting": 0,
@@ -20,8 +21,8 @@
                 "v3api"
             ],
             "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
+            "sites": 3,
+            "prevalence": 0.000302,
             "cnames": [],
             "responseHashes": [],
             "type": "Preflight",
@@ -29,7 +30,8 @@
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "nettavisen.no",
-                "live.nettavisen.no"
+                "live.nettavisen.no",
+                "www.liverpool.no"
             ]
         },
         {
@@ -40,18 +42,40 @@
                 "v3api"
             ],
             "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
+            "sites": 3,
+            "prevalence": 0.000302,
             "cnames": [],
             "responseHashes": [
-                "3d66672e095ec260bfdb1245514ceebccf70bb58e556ae81de469b9e13243fae"
+                "eac6a6f7999f60da552c704c69cbc914e0aec311635425d54d70f291327cf7b0",
+                "8d623702ebcfba9cee9db4c29328b157bc6639be9782f8a94c2b63713b08f196"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "nettavisen.no",
-                "live.nettavisen.no"
+                "live.nettavisen.no",
+                "www.liverpool.no"
+            ]
+        },
+        {
+            "rule": "nifs\\.no\\/socket\\.io\\/",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "websocket"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [],
+            "type": "WebSocket",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "nettavisen.no",
+                "www.liverpool.no"
             ]
         }
     ],
@@ -61,12 +85,17 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 1
+            "prevalence": 0.625
+        },
+        {
+            "domain": "ntb.no",
+            "prevalence": 0.375
         }
     ],
     "types": {
-        "Preflight": 2,
-        "Fetch": 2
+        "Preflight": 3,
+        "Fetch": 3,
+        "WebSocket": 2
     },
     "nameservers": [
         "ns-bar.i.bitbit.net",

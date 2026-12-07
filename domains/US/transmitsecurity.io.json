@@ -8,9 +8,9 @@
     "sites": 11,
     "subdomains": [
         "platform-websdk",
+        "api",
         "api.ubs",
-        "api.eu",
-        "api"
+        "api.eu"
     ],
     "cnames": [
         {
@@ -26,8 +26,130 @@
             "resolved": "api.transmitsecurity.io"
         }
     ],
-    "fingerprinting": 1,
+    "fingerprinting": 3,
     "resources": [
+        {
+            "rule": "transmitsecurity\\.io\\/platform-websdk\\/2\\.x\\/ts-platform-websdk\\.js",
+            "cookies": 0.0000137,
+            "fingerprinting": 3,
+            "subdomains": [
+                "platform-websdk"
+            ],
+            "apis": {
+                "Navigator.prototype.userAgent": 2,
+                "Date.prototype.getTime": 2,
+                "window.localStorage": 2,
+                "window.sessionStorage": 2,
+                "NavigatorUAData.prototype.brands": 2,
+                "speechSynthesis.__proto__.getVoices": 2,
+                "window.innerHeight": 2,
+                "window.outerHeight": 2,
+                "Screen.prototype.width": 2,
+                "NavigatorUAData.prototype.platform": 2,
+                "Screen.prototype.height": 2,
+                "window.outerWidth": 2,
+                "window.screenX": 2,
+                "WebGLRenderingContext.prototype.getExtension": 2,
+                "WebGLRenderingContext.prototype.getParameter": 2,
+                "CanvasRenderingContext2D.prototype.isPointInPath": 2,
+                "HTMLCanvasElement.prototype.toDataURL": 2,
+                "Navigator.prototype.platform": 2,
+                "Navigator.prototype.maxTouchPoints": 2,
+                "Navigator.prototype.getBattery": 2,
+                "HTMLMediaElement.prototype.canPlayType": 2,
+                "Navigator.prototype.connection": 2,
+                "Navigator.prototype.cookieEnabled": 2,
+                "Navigator.prototype.deviceMemory": 2,
+                "Navigator.prototype.hardwareConcurrency": 2,
+                "window.indexedDB": 2,
+                "Navigator.prototype.languages": 2,
+                "Navigator.prototype.language": 2,
+                "Date.prototype.getTimezoneOffset": 2,
+                "Navigator.prototype.webdriver": 2,
+                "Navigator.prototype.product": 2,
+                "NavigatorUAData.prototype.getHighEntropyValues": 2,
+                "Navigator.prototype.storage": 2,
+                "Navigator.prototype.onLine": 2,
+                "Navigator.prototype.productSub": 2,
+                "Navigator.prototype.mediaDevices": 2,
+                "MediaDevices.prototype.enumerateDevices": 2,
+                "OfflineAudioContext.prototype.constructor": 2,
+                "Performance.prototype.memory": 2,
+                "Navigator.prototype.plugins": 2,
+                "Screen.prototype.availLeft": 2,
+                "Screen.prototype.availTop": 2,
+                "Screen.prototype.availHeight": 2,
+                "Screen.prototype.availWidth": 2,
+                "Screen.prototype.colorDepth": 2,
+                "Screen.prototype.pixelDepth": 2,
+                "Screen.prototype.orientation": 2,
+                "window.devicePixelRatio": 2,
+                "Intl.DateTimeFormat.prototype.resolvedOptions": 2,
+                "Navigator.prototype.vendor": 2,
+                "Navigator.prototype.permissions": 2,
+                "AudioBuffer.prototype.getChannelData": 2
+            },
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "5c251ee065cc3ff20f42e75d6845175bef0daf696089ad74da762c3a12da0495"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "tiaa.org",
+                "auth.tiaa.org"
+            ]
+        },
+        {
+            "rule": "transmitsecurity\\.io\\/risk-collect\\/device\\/conf",
+            "cookies": 0.000048,
+            "fingerprinting": 0,
+            "subdomains": [
+                "api",
+                "api.ubs",
+                "api.eu"
+            ],
+            "apis": {},
+            "sites": 7,
+            "prevalence": 0.000048,
+            "cnames": [
+                {
+                    "original": "risk-amer.nexa.ubs.com",
+                    "resolved": "api.ubs.transmitsecurity.io"
+                },
+                {
+                    "original": "stats.par.sg.fr",
+                    "resolved": "api.eu.transmitsecurity.io"
+                },
+                {
+                    "original": "tsdrs.schwab.com",
+                    "resolved": "api.transmitsecurity.io"
+                }
+            ],
+            "responseHashes": [
+                "658206cf36b38e88736e0cc1bfb9aca4b956082002ecc42cfe9f6abd31d0ea5c",
+                "5df4567b233d702534e3b497fe02853a98af1e6f250a0ec5f73c262d928bb699",
+                "92a1491f78217c15387542a33e35f4073f1b9c321aeca85897b8360b0e905aff",
+                "841b12e61f677628b39a354156bf44528f7dd9016cb7408aee23c53cd54841a3",
+                "c5f52f7f27c6097ef8f9ff605f03c1a859b4e0abd340ea05c5872752d77044ab",
+                "efbc5c5e03f5c247c501ae50c20296ae0e2af0a51b34f666c880cfb54c56ed5e"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "tiaa.org",
+                "auth.tiaa.org",
+                "onlineservices.ubs.com",
+                "particuliers.sg.fr",
+                "schwab.com",
+                "workplace.schwab.com",
+                "www.schwab.com"
+            ]
+        },
         {
             "rule": "transmitsecurity\\.io\\/platform-websdk\\/1\\.x\\/ts-platform-websdk\\.js",
             "cookies": 0.0000206,
@@ -56,7 +178,46 @@
             ]
         },
         {
-            "rule": "transmitsecurity\\.io\\/risk-collect\\/device\\/conf",
+            "rule": "transmitsecurity\\.io\\/risk-collect\\/device\\/events",
+            "cookies": 0.0000412,
+            "fingerprinting": 0,
+            "subdomains": [
+                "api.ubs",
+                "api.eu",
+                "api"
+            ],
+            "apis": {},
+            "sites": 6,
+            "prevalence": 0.0000412,
+            "cnames": [
+                {
+                    "original": "risk-amer.nexa.ubs.com",
+                    "resolved": "api.ubs.transmitsecurity.io"
+                },
+                {
+                    "original": "stats.par.sg.fr",
+                    "resolved": "api.eu.transmitsecurity.io"
+                },
+                {
+                    "original": "tsdrs.schwab.com",
+                    "resolved": "api.transmitsecurity.io"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Preflight",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "ubs.com",
+                "onlineservices.ubs.com",
+                "particuliers.sg.fr",
+                "schwab.com",
+                "workplace.schwab.com",
+                "www.schwab.com"
+            ]
+        },
+        {
+            "rule": "transmitsecurity\\.io\\/risk-collect\\/device\\/events",
             "cookies": 0.0000412,
             "fingerprinting": 0,
             "subdomains": [
@@ -82,57 +243,11 @@
                 }
             ],
             "responseHashes": [
-                "9f08565c9d4fd440bf42f1420e09e401f3a81916288e9f8dc0dec6874e02344b",
-                "25a4b8975cd55731b07ad488f4ce83c3f484e2954afe8d149629ff4bf44d434e",
-                "fb44529df697109020235bc9ca4415b2e6d78bca01e0583bc7a1d9070d432be6",
-                "615afaac253a5756f4ddcb3c381759e5c51cf612939caf792a62095e0ecc1eb4",
-                "63e5c7a67ccb1c781a7d7a8bde49b0289a1156fca701778443467df409f2bff0"
-            ],
-            "type": "Fetch",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "ubs.com",
-                "particuliers.sg.fr",
-                "schwab.com",
-                "welcome.schwab.com",
-                "workplace.schwab.com",
-                "www.schwab.com"
-            ]
-        },
-        {
-            "rule": "transmitsecurity\\.io\\/risk-collect\\/device\\/events",
-            "cookies": 0.000048,
-            "fingerprinting": 0,
-            "subdomains": [
-                "api.ubs",
-                "api.eu",
-                "api"
-            ],
-            "apis": {},
-            "sites": 7,
-            "prevalence": 0.000048,
-            "cnames": [
-                {
-                    "original": "risk-amer.nexa.ubs.com",
-                    "resolved": "api.ubs.transmitsecurity.io"
-                },
-                {
-                    "original": "stats.par.sg.fr",
-                    "resolved": "api.eu.transmitsecurity.io"
-                },
-                {
-                    "original": "tsdrs.schwab.com",
-                    "resolved": "api.transmitsecurity.io"
-                }
-            ],
-            "responseHashes": [
-                "224ccd37b5ec5b3f27502573d54d9c005f0e50a7258697e5a76b8ab3edf675a8",
-                "f3a9d7262c5b0eca0d1500028ef11c38c2a57ee9ea6d2c8ea1c265a97de1ab18",
-                "fa22154e9d889ef295f170883b2a27ab7d3ad75cc83cc21b566b4a096d0f433a",
-                "ee8fbebbf674d83e2d7cbd171a9bd31fbda936e9319c1f215759c215f5392c92",
-                "bf9994d3880ad09ecaecfa1fcddabd981fbd10e80584aa98c9695e46246f74a4",
-                "40737c42273e070c40d5c2169bd3334a11cd2778dd95b87933a2bbed8babd47b"
+                "351a25f833ceb1a469f084bd057a724c1ff1b9aba340fa8b3402eee53890cf89",
+                "3b0d4bc9215e6df0ab7e0299659e7d50476264d1e56a24bf6fe52a0f9cb4ea0b",
+                "6f4bef329f8443109e8818cd1f64afb57d3074b24be8b7799d8af872d53443b1",
+                "015ea0bd2588eb509aa59ea9ee5c62a342325763f18764a12e5c056ff0c88dc0",
+                "0012917cb1132fbd7794df41228f905db5ea0d315c00386cc79f6aef261c760e"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -142,47 +257,6 @@
                 "onlineservices.ubs.com",
                 "particuliers.sg.fr",
                 "schwab.com",
-                "welcome.schwab.com",
-                "workplace.schwab.com",
-                "www.schwab.com"
-            ]
-        },
-        {
-            "rule": "transmitsecurity\\.io\\/risk-collect\\/device\\/events",
-            "cookies": 0.000048,
-            "fingerprinting": 0,
-            "subdomains": [
-                "api.ubs",
-                "api.eu",
-                "api"
-            ],
-            "apis": {},
-            "sites": 7,
-            "prevalence": 0.000048,
-            "cnames": [
-                {
-                    "original": "risk-amer.nexa.ubs.com",
-                    "resolved": "api.ubs.transmitsecurity.io"
-                },
-                {
-                    "original": "stats.par.sg.fr",
-                    "resolved": "api.eu.transmitsecurity.io"
-                },
-                {
-                    "original": "tsdrs.schwab.com",
-                    "resolved": "api.transmitsecurity.io"
-                }
-            ],
-            "responseHashes": [],
-            "type": "Preflight",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "ubs.com",
-                "onlineservices.ubs.com",
-                "particuliers.sg.fr",
-                "schwab.com",
-                "welcome.schwab.com",
                 "workplace.schwab.com",
                 "www.schwab.com"
             ]
@@ -194,22 +268,22 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 0.625
+            "prevalence": 0.75
         },
         {
             "domain": "go-mpulse.net",
-            "prevalence": 0.375
+            "prevalence": 0.25
         }
     ],
     "types": {
-        "Script": 3,
+        "Script": 5,
         "Fetch": 13,
-        "Preflight": 7
+        "Preflight": 6
     },
     "nameservers": [
         "ns-1357.awsdns-41.org",
-        "ns-702.awsdns-23.net",
+        "ns-1889.awsdns-44.co.uk",
         "ns-383.awsdns-47.com",
-        "ns-1889.awsdns-44.co.uk"
+        "ns-702.awsdns-23.net"
     ]
 }
