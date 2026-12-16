@@ -4,16 +4,15 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.0000343,
-    "sites": 5,
+    "prevalence": 0.0000412,
+    "sites": 6,
     "subdomains": [
         "connect",
-        "waiting-room-websocket",
         "anonymous",
         "api-no-cache"
     ],
     "cnames": [],
-    "fingerprinting": 3,
+    "fingerprinting": 1,
     "resources": [
         {
             "rule": "qub\\.ca\\/authorize",
@@ -32,28 +31,28 @@
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "canadianliving.com",
-                "www.coupdepouce.com",
-                "www.journaldemontreal.com"
+                "www.canadianliving.com",
+                "www.coupdepouce.com"
             ]
         },
         {
-            "rule": "qub\\.ca\\/",
-            "cookies": 0,
+            "rule": "qub\\.ca\\/bypass-waiting-room",
+            "cookies": 0.0000137,
             "fingerprinting": 0,
             "subdomains": [
-                "waiting-room-websocket"
+                "connect"
             ],
             "apis": {},
             "sites": 2,
             "prevalence": 0.0000137,
             "cnames": [],
             "responseHashes": [],
-            "type": "WebSocket",
+            "type": "Document",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "canadianliving.com",
-                "www.journaldemontreal.com"
+                "www.coupdepouce.com"
             ]
         },
         {
@@ -72,23 +71,43 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "coupdepouce.com",
+                "canadianliving.com",
+                "www.canadianliving.com",
                 "www.coupdepouce.com",
-                "www.journaldemontreal.com",
                 "www.recettes.qc.ca",
                 "www.tvaplus.ca"
             ]
         },
         {
-            "rule": "qub\\.ca\\/collector-service\\/event",
+            "rule": "qub\\.ca\\/api\\/anonymous-id\\/redirect\\/callback",
             "cookies": 0.0000137,
+            "fingerprinting": 0,
+            "subdomains": [
+                "connect"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [],
+            "type": "Document",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "canadianliving.com",
+                "www.coupdepouce.com"
+            ]
+        },
+        {
+            "rule": "qub\\.ca\\/collector-service\\/event",
+            "cookies": 0.0000206,
             "fingerprinting": 0,
             "subdomains": [
                 "api-no-cache"
             ],
             "apis": {},
-            "sites": 2,
-            "prevalence": 0.0000137,
+            "sites": 3,
+            "prevalence": 0.0000206,
             "cnames": [],
             "responseHashes": [
                 "c955e57777ec0d73639dca6748560d00aa5eb8e12f13ebb2ed9656add3908f97"
@@ -97,28 +116,55 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "coupdepouce.com",
+                "canadianliving.com",
+                "www.coupdepouce.com",
                 "www.tvaplus.ca"
             ]
         },
         {
             "rule": "qub\\.ca\\/collector-service\\/event",
-            "cookies": 0.0000137,
+            "cookies": 0.0000206,
             "fingerprinting": 0,
             "subdomains": [
                 "api-no-cache"
             ],
             "apis": {},
-            "sites": 2,
-            "prevalence": 0.0000137,
+            "sites": 3,
+            "prevalence": 0.0000206,
             "cnames": [],
             "responseHashes": [],
             "type": "Preflight",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "coupdepouce.com",
+                "canadianliving.com",
+                "www.coupdepouce.com",
                 "www.tvaplus.ca"
+            ]
+        },
+        {
+            "rule": "qub\\.ca\\/anonymous-id\\/lib",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "anonymous"
+            ],
+            "apis": {
+                "window.localStorage": 3
+            },
+            "sites": 3,
+            "prevalence": 0.0000206,
+            "cnames": [],
+            "responseHashes": [
+                "c2328be207cc3e4799400e8f57aaa1615801d5a7d025ff99e31fb5ec8b88a870"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "guideautoweb.com",
+                "www.journaldemontreal.com",
+                "www.recettes.qc.ca"
             ]
         }
     ],
@@ -132,15 +178,15 @@
         }
     ],
     "types": {
-        "Document": 8,
-        "WebSocket": 2,
-        "Fetch": 2,
-        "Preflight": 2
+        "Document": 12,
+        "Fetch": 3,
+        "Preflight": 3,
+        "Script": 3
     },
     "nameservers": [
-        "ns-1779.awsdns-30.co.uk",
         "ns-204.awsdns-25.com",
+        "ns-793.awsdns-35.net",
         "ns-1337.awsdns-39.org",
-        "ns-793.awsdns-35.net"
+        "ns-1779.awsdns-30.co.uk"
     ]
 }

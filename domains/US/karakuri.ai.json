@@ -4,40 +4,105 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.0000137,
-    "sites": 2,
+    "prevalence": 0.0000206,
+    "sites": 3,
     "subdomains": [
-        "mufg",
-        "dinos"
+        "dinos",
+        "iijmio",
+        "takashimaya",
+        "analytics"
     ],
     "cnames": [],
-    "fingerprinting": 1,
+    "fingerprinting": 2,
     "resources": [
         {
             "rule": "karakuri\\.ai\\/api\\/chats\\/popup\\.js",
             "cookies": 0,
             "fingerprinting": 1,
             "subdomains": [
-                "mufg",
-                "dinos"
+                "dinos",
+                "iijmio",
+                "takashimaya"
             ],
             "apis": {
-                "Navigator.prototype.product": 1,
-                "Navigator.prototype.userAgent": 1,
-                "Date.prototype.getTime": 1
+                "Navigator.prototype.product": 3,
+                "Navigator.prototype.userAgent": 3,
+                "Date.prototype.getTime": 3,
+                "window.localStorage": 1,
+                "window.innerHeight": 1
             },
-            "sites": 2,
-            "prevalence": 0.0000137,
+            "sites": 3,
+            "prevalence": 0.0000206,
             "cnames": [],
             "responseHashes": [
-                "c520efea17e409bc160af57c764783111a36d204445f2fc6bd1f2998ae1103f0"
+                "6f930c623fc6419551e1a4e8571e33a3a5f9b611838066e15a106e6f5d265210",
+                "f472dede4573a108f8b71f333125c3de907d984c1f19a1577e4b1b42aa965c2a"
             ],
             "type": "Script",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "mufg.jp",
-                "www.dinos.co.jp"
+                "dinos.co.jp",
+                "www.iijmio.jp",
+                "www.takashimaya.co.jp"
+            ]
+        },
+        {
+            "rule": "karakuri\\.ai\\/v1\\/analytics\\.js",
+            "cookies": 0,
+            "fingerprinting": 2,
+            "subdomains": [
+                "analytics"
+            ],
+            "apis": {
+                "window.localStorage": 1,
+                "window.devicePixelRatio": 1,
+                "window.innerHeight": 1,
+                "window.innerWidth": 1,
+                "window.outerHeight": 1,
+                "window.outerWidth": 1,
+                "Navigator.prototype.userAgent": 1,
+                "Navigator.prototype.language": 1
+            },
+            "sites": 3,
+            "prevalence": 0.0000206,
+            "cnames": [],
+            "responseHashes": [
+                "3a6ed3537528dfc00b0598e23b6d5d85504a036d725c0d4ae08ecc3c7ee47e3a"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "dinos.co.jp",
+                "www.iijmio.jp",
+                "www.takashimaya.co.jp"
+            ]
+        },
+        {
+            "rule": "karakuri\\.ai\\/api\\/action",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "dinos",
+                "iijmio",
+                "takashimaya"
+            ],
+            "apis": {},
+            "sites": 3,
+            "prevalence": 0.0000206,
+            "cnames": [],
+            "responseHashes": [
+                "d10c1b990aafb6c401f9be5abba1086577f3bd45c92f86cafcf3846fd0c59d5c",
+                "4d4e6278a7e529cfb494efcf2fe87ccda478fcc8d76e7f39c8d2c263fb85166c"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "dinos.co.jp",
+                "www.iijmio.jp",
+                "www.takashimaya.co.jp"
             ]
         }
     ],
@@ -46,17 +111,22 @@
     "cookies": 0,
     "topInitiators": [
         {
+            "domain": "first party",
+            "prevalence": 0.6
+        },
+        {
             "domain": "googletagmanager.com",
-            "prevalence": 1
+            "prevalence": 0.4
         }
     ],
     "types": {
-        "Script": 2
+        "Script": 6,
+        "Fetch": 3
     },
     "nameservers": [
-        "ns-102.awsdns-12.com",
-        "ns-702.awsdns-23.net",
         "ns-1147.awsdns-15.org",
-        "ns-1874.awsdns-42.co.uk"
+        "ns-1874.awsdns-42.co.uk",
+        "ns-102.awsdns-12.com",
+        "ns-702.awsdns-23.net"
     ]
 }

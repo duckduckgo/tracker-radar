@@ -4,34 +4,42 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.00000686,
-    "sites": 1,
+    "prevalence": 0.0000137,
+    "sites": 2,
     "subdomains": [
-        "collector"
+        "bjs",
+        "collector",
+        "sasm"
     ],
     "cnames": [],
     "fingerprinting": 2,
     "resources": [
         {
-            "rule": "bubbi\\.ai\\/collect",
+            "rule": "bubbi\\.ai\\/byggmax\\/v1\\/js\\/bubbi\\.js",
             "cookies": 0,
-            "fingerprinting": 0,
+            "fingerprinting": 1,
             "subdomains": [
-                "collector"
+                "bjs"
             ],
-            "apis": {},
+            "apis": {
+                "Navigator.prototype.userAgent": 2,
+                "Navigator.prototype.webdriver": 2,
+                "Screen.prototype.height": 2,
+                "window.innerHeight": 2,
+                "Date.prototype.getTime": 2
+            },
             "sites": 2,
             "prevalence": 0.0000137,
             "cnames": [],
             "responseHashes": [
-                "10fa9c875366db7ddaca242983d5bfa513b13c1964352eebb9f42db7f784f549"
+                "719f6d1d07dff0efe2d70de3fba13b57860d67fada4c6bc5d61d5ddbc45883f0"
             ],
-            "type": "Fetch",
+            "type": "Script",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "extra.com",
-                "www.extra.com"
+                "byggmax.no",
+                "www.byggmax.se"
             ]
         },
         {
@@ -42,6 +50,73 @@
                 "collector"
             ],
             "apis": {},
+            "sites": 3,
+            "prevalence": 0.0000206,
+            "cnames": [],
+            "responseHashes": [],
+            "type": "Preflight",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "byggmax.no",
+                "www.byggmax.no",
+                "www.byggmax.se"
+            ]
+        },
+        {
+            "rule": "bubbi\\.ai\\/collect",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "collector"
+            ],
+            "apis": {},
+            "sites": 3,
+            "prevalence": 0.0000206,
+            "cnames": [],
+            "responseHashes": [
+                "10fa9c875366db7ddaca242983d5bfa513b13c1964352eebb9f42db7f784f549",
+                "179937ce3602b5fc46c821f333cef7a512677096efdb7cbfb036af82c542bc7c"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "byggmax.no",
+                "www.byggmax.no",
+                "www.byggmax.se"
+            ]
+        },
+        {
+            "rule": "bubbi\\.ai\\/prediction",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "sasm"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "45b41365cc95a3b69479290548d502d264b53cb05a0610e2d14f5591728a3aa3"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "byggmax.no",
+                "www.byggmax.se"
+            ]
+        },
+        {
+            "rule": "bubbi\\.ai\\/prediction",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "sasm"
+            ],
+            "apis": {},
             "sites": 2,
             "prevalence": 0.0000137,
             "cnames": [],
@@ -50,26 +125,27 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "extra.com",
-                "www.extra.com"
+                "byggmax.no",
+                "www.byggmax.se"
             ]
         }
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.00000686,
+    "cookies": 0,
     "topInitiators": [
         {
-            "domain": "googletagmanager.com",
+            "domain": "first party",
             "prevalence": 1
         }
     ],
     "types": {
-        "Fetch": 2,
-        "Preflight": 2
+        "Script": 2,
+        "Preflight": 5,
+        "Fetch": 5
     },
     "nameservers": [
-        "ns5.rackfish.net",
-        "ns4.rackfish.net"
+        "ns4.rackfish.net",
+        "ns5.rackfish.net"
     ]
 }

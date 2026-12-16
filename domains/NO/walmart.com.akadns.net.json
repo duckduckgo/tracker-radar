@@ -12,9 +12,14 @@
     "prevalence": 0.000101,
     "sites": 1,
     "subdomains": [
+        "a.www-cdn",
         "b.www-cdn"
     ],
     "cnames": [
+        {
+            "original": "a.www.walmart.com",
+            "resolved": "a.www-cdn.walmart.com.akadns.net"
+        },
         {
             "original": "b.www.walmart.com",
             "resolved": "b.www-cdn.walmart.com.akadns.net"
@@ -22,6 +27,33 @@
     ],
     "fingerprinting": 2,
     "resources": [
+        {
+            "rule": "walmart\\.com\\.akadns\\.net\\/analytics",
+            "cookies": 0.000201,
+            "fingerprinting": 0,
+            "subdomains": [
+                "a.www-cdn"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "a.www.walmart.com",
+                    "resolved": "a.www-cdn.walmart.com.akadns.net"
+                }
+            ],
+            "responseHashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "type": "Ping",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "walmart.com",
+                "www.walmart.com"
+            ]
+        },
         {
             "rule": "walmart\\.com\\.akadns\\.net\\/log\\.gif",
             "cookies": 0.000201,
@@ -116,7 +148,7 @@
         }
     ],
     "types": {
-        "Ping": 4,
+        "Ping": 6,
         "XHR": 2
     },
     "nameservers": []

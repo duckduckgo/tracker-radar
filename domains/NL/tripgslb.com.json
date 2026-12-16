@@ -4,19 +4,108 @@
     "source": [
         "DuckDuckGo-NL"
     ],
-    "prevalence": 0.000101,
-    "sites": 1,
+    "prevalence": 0.000201,
+    "sites": 2,
     "subdomains": [
-        "dimg04-tripcdn-com.t1.geo"
+        "travix-cert2.t1.geo",
+        "dimg04-tripcdn-com.t1.geo",
+        "trip-ak.t1.geo"
     ],
     "cnames": [
         {
             "original": "dimg04.tripcdn.com",
             "resolved": "dimg04-tripcdn-com.t1.geo.tripgslb.com"
+        },
+        {
+            "original": "rest.cheaptickets.nl",
+            "resolved": "travix-cert2.t1.geo.tripgslb.com"
+        },
+        {
+            "original": "ubt-sin.tripcdn.com",
+            "resolved": "trip-ak.t1.geo.tripgslb.com"
         }
     ],
     "fingerprinting": 3,
     "resources": [
+        {
+            "rule": "tripgslb\\.com\\/restapi\\/soa2\\/36017\\/airports_v2",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "travix-cert2.t1.geo"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "rest.cheaptickets.nl",
+                    "resolved": "travix-cert2.t1.geo.tripgslb.com"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Preflight",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "cheaptickets.nl",
+                "www.cheaptickets.nl"
+            ]
+        },
+        {
+            "rule": "tripgslb\\.com\\/restapi\\/soa2\\/36017\\/airports_v2",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "travix-cert2.t1.geo"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "rest.cheaptickets.nl",
+                    "resolved": "travix-cert2.t1.geo.tripgslb.com"
+                }
+            ],
+            "responseHashes": [
+                "ead9adf7140e6d158273c480d2f4bc6b33189f81ea6306c32509803007ed6f4f"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "cheaptickets.nl",
+                "www.cheaptickets.nl"
+            ]
+        },
+        {
+            "rule": "tripgslb\\.com\\/restapi\\/soa2\\/16163\\/saveLogInfo",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "travix-cert2.t1.geo"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "rest.cheaptickets.nl",
+                    "resolved": "travix-cert2.t1.geo.tripgslb.com"
+                }
+            ],
+            "responseHashes": [
+                "862887b2995d2c1cfe19cd21a7966e2ec1a944eff6145ad32c6560f49ec89c54"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "cheaptickets.nl",
+                "www.cheaptickets.nl"
+            ]
+        },
         {
             "rule": "tripgslb\\.com\\/images\\/05E2t12000p99tp92983F\\.webp",
             "cookies": 0,
@@ -43,6 +132,60 @@
                 "trip.com",
                 "www.trip.com"
             ]
+        },
+        {
+            "rule": "tripgslb\\.com\\/bee\\/collect",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "trip-ak.t1.geo"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "ubt-sin.tripcdn.com",
+                    "resolved": "trip-ak.t1.geo.tripgslb.com"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Preflight",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {
+                "UBT_VID": 0.00010054293183189222
+            },
+            "exampleSites": [
+                "trip.com",
+                "www.trip.com"
+            ]
+        },
+        {
+            "rule": "tripgslb\\.com\\/bee\\/collect",
+            "cookies": 0.000201,
+            "fingerprinting": 0,
+            "subdomains": [
+                "trip-ak.t1.geo"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "ubt-sin.tripcdn.com",
+                    "resolved": "trip-ak.t1.geo.tripgslb.com"
+                }
+            ],
+            "responseHashes": [
+                "661a19fb390e8bde2666a1fde911ec98defde2eb4971c31d243905186795bed9"
+            ],
+            "type": "Ping",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "trip.com",
+                "www.trip.com"
+            ]
         }
     ],
     "categories": [],
@@ -51,14 +194,25 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 1
+            "prevalence": 0.5
+        },
+        {
+            "domain": "travix.com",
+            "prevalence": 0.4375
+        },
+        {
+            "domain": "tripcdn.com",
+            "prevalence": 0.0625
         }
     ],
     "types": {
-        "Image": 2
+        "Preflight": 4,
+        "XHR": 4,
+        "Image": 2,
+        "Ping": 2
     },
     "nameservers": [
-        "hope.ns.cloudflare.com",
-        "plato.ns.cloudflare.com"
+        "plato.ns.cloudflare.com",
+        "hope.ns.cloudflare.com"
     ]
 }

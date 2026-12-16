@@ -11,8 +11,8 @@
     "sites": 3,
     "subdomains": [
         "files",
-        "hl",
-        "hit-pool"
+        "hit-pool",
+        "hl"
     ],
     "cnames": [],
     "fingerprinting": 2,
@@ -29,7 +29,8 @@
                 "Navigator.prototype.userAgent": 2,
                 "window.localStorage": 2,
                 "window.innerHeight": 2,
-                "PerformanceTiming.prototype.navigationStart": 2
+                "PerformanceTiming.prototype.navigationStart": 2,
+                "window.innerWidth": 1
             },
             "sites": 2,
             "prevalence": 0.000201,
@@ -41,30 +42,8 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "geo.de",
+                "jutarnji.hr",
                 "www.stern.de"
-            ]
-        },
-        {
-            "rule": "upscore\\.com\\/configuration\\/geo\\.de",
-            "cookies": 0,
-            "fingerprinting": 0,
-            "subdomains": [
-                "hl"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
-            "cnames": [],
-            "responseHashes": [
-                "f974f6350859dfbd575680d155f6aa2e0324f8c8b2f62ee2c98bab92adad5850"
-            ],
-            "type": "Fetch",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "geo.de",
-                "www.geo.de"
             ]
         },
         {
@@ -85,9 +64,31 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "geo.de",
-                "www.geo.de",
+                "jutarnji.hr",
+                "www.jutarnji.hr",
                 "www.stern.de"
+            ]
+        },
+        {
+            "rule": "upscore\\.com\\/",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "hit-pool"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [
+                "a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "playboy.de",
+                "www.playboy.de"
             ]
         },
         {
@@ -102,7 +103,7 @@
             "prevalence": 0.000201,
             "cnames": [],
             "responseHashes": [
-                "f72374f96fe69b13ca93f704c98fe0f7aa0521f02d6f8518c431ea4f47b6461c"
+                "41dab744e70afda76da22488f881e61583da5a1a359db0f1e912e8ce3c320655"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -119,13 +120,17 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 1
+            "prevalence": 0.75
+        },
+        {
+            "domain": "privacy-center.org",
+            "prevalence": 0.25
         }
     ],
     "types": {
         "Script": 2,
-        "Fetch": 4,
-        "Ping": 3
+        "Ping": 3,
+        "Fetch": 4
     },
     "nameservers": [
         "duke.ns.cloudflare.com",

@@ -7,12 +7,17 @@
     "prevalence": 0.000101,
     "sites": 1,
     "subdomains": [
-        "dimg04-tripcdn-com.t1.geo"
+        "dimg04-tripcdn-com.t1.geo",
+        "trip-ak.t1.geo"
     ],
     "cnames": [
         {
             "original": "dimg04.tripcdn.com",
             "resolved": "dimg04-tripcdn-com.t1.geo.tripgslb.com"
+        },
+        {
+            "original": "ubt-sin.tripcdn.com",
+            "resolved": "trip-ak.t1.geo.tripgslb.com"
         }
     ],
     "fingerprinting": 3,
@@ -43,6 +48,87 @@
                 "trip.com",
                 "de.trip.com"
             ]
+        },
+        {
+            "rule": "tripgslb\\.com\\/bee\\/collect",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "trip-ak.t1.geo"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "ubt-sin.tripcdn.com",
+                    "resolved": "trip-ak.t1.geo.tripgslb.com"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Preflight",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {
+                "UBT_VID": 0.00010053282396702523
+            },
+            "exampleSites": [
+                "trip.com",
+                "de.trip.com"
+            ]
+        },
+        {
+            "rule": "tripgslb\\.com\\/bee\\/collect",
+            "cookies": 0.000201,
+            "fingerprinting": 0,
+            "subdomains": [
+                "trip-ak.t1.geo"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "ubt-sin.tripcdn.com",
+                    "resolved": "trip-ak.t1.geo.tripgslb.com"
+                }
+            ],
+            "responseHashes": [
+                "3326ee7beed1712b2f974616641ac83d3c1c5f263176d3a4f0b26497e4e6ddb5"
+            ],
+            "type": "Ping",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "trip.com",
+                "de.trip.com"
+            ]
+        },
+        {
+            "rule": "tripgslb\\.com\\/bf\\.gif",
+            "cookies": 0.000201,
+            "fingerprinting": 0,
+            "subdomains": [
+                "trip-ak.t1.geo"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "ubt-sin.tripcdn.com",
+                    "resolved": "trip-ak.t1.geo.tripgslb.com"
+                }
+            ],
+            "responseHashes": [
+                "77b1d2c0857d4e95d4c2ae7aa0abc5aaafa6bd4581b31203d1592759c26f5c44"
+            ],
+            "type": "Image",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "trip.com",
+                "de.trip.com"
+            ]
         }
     ],
     "categories": [],
@@ -51,11 +137,17 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 1
+            "prevalence": 0.9
+        },
+        {
+            "domain": "tripcdn.com",
+            "prevalence": 0.1
         }
     ],
     "types": {
-        "Image": 2
+        "Image": 4,
+        "Preflight": 2,
+        "Ping": 2
     },
     "nameservers": [
         "hope.ns.cloudflare.com",

@@ -9,17 +9,81 @@
     "source": [
         "DuckDuckGo-AU"
     ],
-    "prevalence": 0.00402,
-    "sites": 40,
+    "prevalence": 0.00392,
+    "sites": 39,
     "subdomains": [
+        "preeziestaticcontent.blob.core",
+        "prod-eventhub-analytics.servicebus",
         "edqprofservus.blob.core",
-        "aepstdciampages01.blob.core",
-        "instocknotify.blob.core",
         "kincromecdnstorage.blob.core"
     ],
     "cnames": [],
     "fingerprinting": 1,
     "resources": [
+        {
+            "rule": "windows\\.net\\/static\\/images\\/start_loading\\.svg",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "preeziestaticcontent.blob.core"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [
+                "76aafbdc28179076ea0d2170bdf63d114ef44ba888eeb3f70e14d6c88358ac12"
+            ],
+            "type": "Image",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "gourmetbasket.com.au",
+                "superbutcher.com.au"
+            ]
+        },
+        {
+            "rule": "windows\\.net\\/static\\/fonts\\/Poppins-Regular-Preezie\\.woff2",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "preeziestaticcontent.blob.core"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [
+                "239eb8da1fd0dc9b1413eafabf2dc0e105ff2291adfd3614f89a1311e79b00d6"
+            ],
+            "type": "Font",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "gourmetbasket.com.au",
+                "superbutcher.com.au"
+            ]
+        },
+        {
+            "rule": "windows\\.net\\/$servicebus\\/websocket",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "prod-eventhub-analytics.servicebus"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [],
+            "type": "WebSocket",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "gourmetbasket.com.au",
+                "superbutcher.com.au"
+            ]
+        },
         {
             "rule": "windows\\.net\\/assets\\/1\\.6\\.3\\/global-intuitive-unicorn\\.css",
             "cookies": 0,
@@ -40,50 +104,6 @@
             "exampleSites": [
                 "bose.com.au",
                 "www.roddandgunn.com"
-            ]
-        },
-        {
-            "rule": "windows\\.net\\/ciamcustomui\\/unified\\.html",
-            "cookies": 0,
-            "fingerprinting": 0,
-            "subdomains": [
-                "aepstdciampages01.blob.core"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
-            "cnames": [],
-            "responseHashes": [
-                "816129735c72d7c1f6c088828c0103a388a66abf5f64c3fd49c01e78266055e0"
-            ],
-            "type": "XHR",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "nsw.gov.au",
-                "www.cityofsydney.nsw.gov.au"
-            ]
-        },
-        {
-            "rule": "windows\\.net\\/stencil\\/fdcdd4dd-e596-4c22-9ba8-7c638a812e77\\.js",
-            "cookies": 0,
-            "fingerprinting": 0,
-            "subdomains": [
-                "instocknotify.blob.core"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
-            "cnames": [],
-            "responseHashes": [
-                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-            ],
-            "type": "Script",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "heritagefruittrees.com.au",
-                "www.heritagefruittrees.com.au"
             ]
         },
         {
@@ -111,43 +131,44 @@
         "CDN"
     ],
     "performance": {},
-    "cookies": 0.000101,
+    "cookies": 0,
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 0.9263565891472868
+            "prevalence": 0.9270833333333334
         },
         {
             "domain": "shopify.com",
-            "prevalence": 0.05426356589147287
+            "prevalence": 0.04861111111111111
         },
         {
             "domain": "preezie.io",
-            "prevalence": 0.007751937984496124
+            "prevalence": 0.013888888888888888
         },
         {
-            "domain": "appdynamics.com",
-            "prevalence": 0.003875968992248062
+            "domain": "adobedtm.com",
+            "prevalence": 0.003472222222222222
         },
         {
             "domain": "googletagmanager.com",
-            "prevalence": 0.003875968992248062
+            "prevalence": 0.003472222222222222
         },
         {
             "domain": "ajax.googleapis.com",
-            "prevalence": 0.003875968992248062
+            "prevalence": 0.003472222222222222
         }
     ],
     "types": {
+        "Image": 2,
+        "Font": 2,
+        "WebSocket": 2,
         "Stylesheet": 2,
-        "XHR": 2,
-        "Script": 2,
         "Media": 2
     },
     "nameservers": [
         "ns1-39.azure-dns.com",
-        "ns2-39.azure-dns.net",
         "ns3-39.azure-dns.org",
+        "ns2-39.azure-dns.net",
         "ns4-39.azure-dns.info"
     ]
 }

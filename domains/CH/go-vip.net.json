@@ -4,13 +4,23 @@
     "source": [
         "DuckDuckGo-CH"
     ],
-    "prevalence": 0.000705,
-    "sites": 7,
+    "prevalence": 0.000905,
+    "sites": 9,
     "subdomains": [
         "nasa-tv",
-        "malwarebytes-api"
+        "malwarebytes-api",
+        "voxmedia-sbnation",
+        "voxmedia-theverge"
     ],
     "cnames": [
+        {
+            "original": "platform.sbnation.com",
+            "resolved": "voxmedia-sbnation.go-vip.net"
+        },
+        {
+            "original": "platform.theverge.com",
+            "resolved": "voxmedia-theverge.go-vip.net"
+        },
         {
             "original": "plus.nasa.gov",
             "resolved": "nasa-tv.go-vip.net"
@@ -20,7 +30,7 @@
             "resolved": "malwarebytes-api.go-vip.net"
         }
     ],
-    "fingerprinting": 0,
+    "fingerprinting": 1,
     "resources": [
         {
             "rule": "go-vip\\.net\\/wp-json\\/nasaplus\\/v1\\/live",
@@ -73,6 +83,60 @@
                 "malwarebytes.com",
                 "www.malwarebytes.com"
             ]
+        },
+        {
+            "rule": "go-vip\\.net\\/wp-content\\/uploads\\/sites\\/2\\/team-logos\\/logo-mmamania\\.png",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "voxmedia-sbnation"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "platform.sbnation.com",
+                    "resolved": "voxmedia-sbnation.go-vip.net"
+                }
+            ],
+            "responseHashes": [
+                "b68fe1800d4546321b025f2c5e17dda68ab3cd7bfc6773c50acae17d2ef66ff7"
+            ],
+            "type": "Image",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "mmamania.com",
+                "www.mmamania.com"
+            ]
+        },
+        {
+            "rule": "go-vip\\.net\\/wp-content\\/uploads\\/sites\\/2\\/2026\\/12\\/LR6B7134\\.jpeg",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "voxmedia-theverge"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [
+                {
+                    "original": "platform.theverge.com",
+                    "resolved": "voxmedia-theverge.go-vip.net"
+                }
+            ],
+            "responseHashes": [
+                "65d9ec759c99bbb7619f1785f587b662d7d855bcb9fcfc284ae99d16f74455b1"
+            ],
+            "type": "Image",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "theverge.com",
+                "www.theverge.com"
+            ]
         }
     ],
     "categories": [],
@@ -86,12 +150,13 @@
     ],
     "types": {
         "XHR": 2,
-        "Preflight": 2
+        "Preflight": 2,
+        "Image": 4
     },
     "nameservers": [
-        "ns4.go-vip.net",
         "ns2.go-vip.net",
+        "ns1.go-vip.net",
         "ns3.go-vip.net",
-        "ns1.go-vip.net"
+        "ns4.go-vip.net"
     ]
 }

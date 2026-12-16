@@ -8,8 +8,6 @@
     "sites": 4,
     "subdomains": [
         "identity",
-        "fw-module.cf.px",
-        "ppm-modules.cf.px",
         "services-epocrates.api"
     ],
     "cnames": [
@@ -31,6 +29,28 @@
             "sites": 2,
             "prevalence": 0.0000137,
             "cnames": [],
+            "responseHashes": [
+                "277bd04088bf7c4c54c7300acf1fccf059d52d0cbf22ec45fb2d85df4aa765a9"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "athenahealth.com",
+                "patient.athenahealth.com"
+            ]
+        },
+        {
+            "rule": "athena\\.io\\/identity\\/api\\/v1\\/lwa-config\\/pre-authn",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "identity"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
             "responseHashes": [],
             "type": "Preflight",
             "firstPartyCookies": {},
@@ -41,21 +61,20 @@
             ]
         },
         {
-            "rule": "athena\\.io\\/remoteEntry\\.js",
+            "rule": "athena\\.io\\/identity\\/api\\/v1\\/lwa-config\\/pre-authn",
             "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
-                "fw-module.cf.px",
-                "ppm-modules.cf.px"
+                "identity"
             ],
             "apis": {},
             "sites": 2,
             "prevalence": 0.0000137,
             "cnames": [],
             "responseHashes": [
-                "3e139165eb778513bfc1ea29a8ddcc0d3d67ec0ba9088aefe92b039070525494"
+                "0c82f468da5dd8079fd21665ce9ce6c718674d49f578687206837b6ab5b09fd9"
             ],
-            "type": "Script",
+            "type": "Fetch",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
@@ -118,30 +137,30 @@
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.00000686,
+    "cookies": 0.00000687,
     "topInitiators": [
         {
             "domain": "datadoghq-browser-agent.com",
-            "prevalence": 0.5555555555555556
+            "prevalence": 0.5238095238095238
         },
         {
             "domain": "first party",
-            "prevalence": 0.4444444444444444
+            "prevalence": 0.47619047619047616
         }
     ],
     "types": {
+        "XHR": 4,
         "Preflight": 4,
-        "Script": 2,
-        "XHR": 2
+        "Fetch": 2
     },
     "nameservers": [
-        "ns03.athenahealth-dns.com",
-        "dns2.p03.nsone.net",
         "dns1.p03.nsone.net",
+        "dns4.p03.nsone.net",
+        "ns04.athenahealth-dns.com",
         "ns01.athenahealth-dns.com",
         "dns3.p03.nsone.net",
-        "dns4.p03.nsone.net",
+        "dns2.p03.nsone.net",
         "ns02.athenahealth-dns.com",
-        "ns04.athenahealth-dns.com"
+        "ns03.athenahealth-dns.com"
     ]
 }

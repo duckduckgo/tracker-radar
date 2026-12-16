@@ -11,14 +11,15 @@
     "sites": 2,
     "subdomains": [
         "services",
-        "cdn"
+        "cdn",
+        "web-messaging"
     ],
     "cnames": [],
     "fingerprinting": 2,
     "resources": [
         {
             "rule": "insurads\\.com\\/init",
-            "cookies": 0.000101,
+            "cookies": 0.000201,
             "fingerprinting": 0,
             "subdomains": [
                 "services"
@@ -28,37 +29,35 @@
             "prevalence": 0.000201,
             "cnames": [],
             "responseHashes": [
-                "baf7d36ac16f63ee88dd6a349dc84f49b94b9932c95bb255ea8002b26970d842"
+                "e34908146a44cf54f44041f79c4e04de00808346b4aadd6970452adfeb36216f"
             ],
             "type": "Script",
             "firstPartyCookies": {},
-            "firstPartyCookiesSent": {
-                "lotame_domain_check": 0.00010053282396702523
-            },
+            "firstPartyCookiesSent": {},
             "exampleSites": [
                 "news24.com",
                 "www.translate.com"
             ]
         },
         {
-            "rule": "insurads\\.com\\/iat-client-1\\.19\\.7b5\\.js",
-            "cookies": 0.000101,
+            "rule": "insurads\\.com\\/iat-client-1\\.19\\.13\\.js",
+            "cookies": 0.000201,
             "fingerprinting": 1,
             "subdomains": [
                 "cdn"
             ],
             "apis": {
-                "Document.cookie getter": 1,
-                "Date.prototype.getTime": 1,
-                "Document.cookie setter": 1,
-                "window.innerWidth": 1,
-                "window.innerHeight": 1
+                "Document.cookie getter": 2,
+                "Date.prototype.getTime": 2,
+                "Document.cookie setter": 2,
+                "window.innerWidth": 2,
+                "window.innerHeight": 2
             },
             "sites": 2,
             "prevalence": 0.000201,
             "cnames": [],
             "responseHashes": [
-                "4174b2d95d873df139775b3a84f4f23d00942e484b89acca3850e8562eaad453"
+                "b29bb3618104c2fdf0e9b2652b5b3a95d2b44300ed7068444413bdb5625442f3"
             ],
             "type": "Script",
             "firstPartyCookies": {},
@@ -76,7 +75,7 @@
                 "cdn"
             ],
             "apis": {
-                "Date.prototype.getTime": 1
+                "Date.prototype.getTime": 2
             },
             "sites": 2,
             "prevalence": 0.000201,
@@ -94,7 +93,7 @@
         },
         {
             "rule": "insurads\\.com\\/initcb",
-            "cookies": 0.000101,
+            "cookies": 0.000201,
             "fingerprinting": 0,
             "subdomains": [
                 "services"
@@ -109,9 +108,28 @@
             "type": "Script",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {
-                "lotame_domain_check": 0.00010053282396702523,
-                "___iat_ses": 0.00020106564793405046
+                "___iat_ses": 0.00020092425155716296
             },
+            "exampleSites": [
+                "news24.com",
+                "www.translate.com"
+            ]
+        },
+        {
+            "rule": "insurads\\.com\\/rt-pub\\/node\\/hub",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "web-messaging"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [],
+            "type": "WebSocket",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
             "exampleSites": [
                 "news24.com",
                 "www.translate.com"
@@ -124,7 +142,11 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 0.6666666666666666
+            "prevalence": 0.3333333333333333
+        },
+        {
+            "domain": "doubleclick.net",
+            "prevalence": 0.3333333333333333
         },
         {
             "domain": "googletagmanager.com",
@@ -132,12 +154,13 @@
         }
     ],
     "types": {
-        "Script": 8
+        "Script": 8,
+        "WebSocket": 2
     },
     "nameservers": [
+        "ns-1070.awsdns-05.org",
         "ns-1779.awsdns-30.co.uk",
         "ns-196.awsdns-24.com",
-        "ns-1070.awsdns-05.org",
         "ns-560.awsdns-06.net"
     ]
 }

@@ -7,8 +7,8 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.00000686,
-    "sites": 1,
+    "prevalence": 0.0000137,
+    "sites": 2,
     "subdomains": [
         "asset"
     ],
@@ -16,7 +16,84 @@
     "fingerprinting": 2,
     "resources": [
         {
+            "rule": "easydmp\\.net\\/js\\/client\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "asset"
+            ],
+            "apis": {
+                "Document.cookie getter": 2,
+                "Date.prototype.getTime": 2
+            },
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "6d41555f0611710b29008d96c3dbb9eb552b48dec3ab44e7fa0a7a68aa497bdd"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "dyson.fr",
+                "www.ktotv.com"
+            ]
+        },
+        {
+            "rule": "easydmp\\.net\\/client_iframe\\.html",
+            "cookies": 0.0000137,
+            "fingerprinting": 1,
+            "subdomains": [
+                "asset"
+            ],
+            "apis": {
+                "Date.prototype.getTime": 2,
+                "window.localStorage": 2,
+                "Document.cookie getter": 2,
+                "window.indexedDB": 2,
+                "Document.cookie setter": 2
+            },
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "6ef077ce4633fdf7afedecc02788e57c33a1416260cc1cac7bdaada7b3da07d3"
+            ],
+            "type": "Document",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "dyson.fr",
+                "www.ktotv.com"
+            ]
+        },
+        {
             "rule": "easydmp\\.net\\/etag\\.php",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "asset"
+            ],
+            "apis": {},
+            "sites": 3,
+            "prevalence": 0.0000206,
+            "cnames": [],
+            "responseHashes": [
+                "4cf135fc3ab022bdb6719ff8a9363358422019dc36c3f2f2be1b5b046d2fa7cf",
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "dyson.fr",
+                "www.dyson.fr",
+                "www.ktotv.com"
+            ]
+        },
+        {
+            "rule": "easydmp\\.net\\/collect_v3\\.php",
             "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
@@ -27,18 +104,18 @@
             "prevalence": 0.0000137,
             "cnames": [],
             "responseHashes": [
-                "9c6d6ff83c0848e44619fa5c4865f5aff0c16753df0b972da1db37c2a95e95c7"
+                "0a9223c2c65921e0ae4cceebf482fa95f5a8c152f8de83ff336b8cd80fb27e5c"
             ],
             "type": "XHR",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "dyson.fr",
-                "www.dyson.fr"
+                "www.ktotv.com"
             ]
         },
         {
-            "rule": "easydmp\\.net\\/collect_v2\\.img\\.php",
+            "rule": "easydmp\\.net\\/get_delivery_data\\.php",
             "cookies": 0.0000137,
             "fingerprinting": 0,
             "subdomains": [
@@ -49,6 +126,28 @@
             "prevalence": 0.0000137,
             "cnames": [],
             "responseHashes": [
+                "46e4b309e5649d20c0ff55e52b2b7d701c181a80b9dd7741ed461bdf526511cb"
+            ],
+            "type": "XHR",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "dyson.fr",
+                "www.ktotv.com"
+            ]
+        },
+        {
+            "rule": "easydmp\\.net\\/collect_v2\\.img\\.php",
+            "cookies": 0.0000206,
+            "fingerprinting": 0,
+            "subdomains": [
+                "asset"
+            ],
+            "apis": {},
+            "sites": 3,
+            "prevalence": 0.0000206,
+            "cnames": [],
+            "responseHashes": [
                 "77b1d2c0857d4e95d4c2ae7aa0abc5aaafa6bd4581b31203d1592759c26f5c44"
             ],
             "type": "Image",
@@ -56,22 +155,29 @@
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "dyson.fr",
-                "www.dyson.fr"
+                "www.dyson.fr",
+                "www.ktotv.com"
             ]
         }
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.00000686,
+    "cookies": 0.0000137,
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 1
+            "prevalence": 0.9090909090909091
+        },
+        {
+            "domain": "email-match.com",
+            "prevalence": 0.09090909090909091
         }
     ],
     "types": {
-        "XHR": 2,
-        "Image": 2
+        "Script": 2,
+        "Document": 2,
+        "XHR": 7,
+        "Image": 3
     },
     "nameservers": [
         "ns109.ovh.net",
