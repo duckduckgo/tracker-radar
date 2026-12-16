@@ -10,9 +10,20 @@
     "prevalence": 0.0000206,
     "sites": 3,
     "subdomains": [
-        "cdn"
+        "cdn",
+        "syncaccess-hag-cap",
+        "syncaccess-hag-di"
     ],
-    "cnames": [],
+    "cnames": [
+        {
+            "original": "subscribe.cdapress.com",
+            "resolved": "syncaccess-hag-cap.syncronex.com"
+        },
+        {
+            "original": "subscribe.dailyinterlake.com",
+            "resolved": "syncaccess-hag-di.syncronex.com"
+        }
+    ],
     "fingerprinting": 3,
     "resources": [
         {
@@ -36,21 +47,21 @@
             "type": "Script",
             "firstPartyCookies": {
                 "ls.authorizationData": {
-                    "ttl": -86382,
+                    "ttl": -86384,
                     "length": 1,
-                    "prevalence": 0.000020588134371890334,
+                    "prevalence": 0.000020607509376416766,
                     "uniqueness": 0.3333333333333333
                 },
                 "authorizationData": {
-                    "ttl": -86382,
+                    "ttl": -86384,
                     "length": 1,
-                    "prevalence": 0.000020588134371890334,
+                    "prevalence": 0.000020607509376416766,
                     "uniqueness": 0.3333333333333333
                 },
                 ".ASPXAUTH": {
-                    "ttl": -86382,
+                    "ttl": -86384,
                     "length": 1,
-                    "prevalence": 0.000020588134371890334,
+                    "prevalence": 0.000020607509376416766,
                     "uniqueness": 0.3333333333333333
                 }
             },
@@ -60,6 +71,36 @@
                 "dailyinterlake.com",
                 "www.journalgazette.net"
             ]
+        },
+        {
+            "rule": "syncronex\\.com\\/portal\\/checksyncaccessloginstatus\\.html",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "syncaccess-hag-cap",
+                "syncaccess-hag-di"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [
+                {
+                    "original": "subscribe.cdapress.com",
+                    "resolved": "syncaccess-hag-cap.syncronex.com"
+                },
+                {
+                    "original": "subscribe.dailyinterlake.com",
+                    "resolved": "syncaccess-hag-di.syncronex.com"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Document",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "cdapress.com",
+                "dailyinterlake.com"
+            ]
         }
     ],
     "categories": [],
@@ -68,15 +109,16 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 0.5833333333333334
+            "prevalence": 0.5
         },
         {
             "domain": "syncronex.com",
-            "prevalence": 0.4166666666666667
+            "prevalence": 0.5
         }
     ],
     "types": {
-        "Script": 3
+        "Script": 3,
+        "Document": 2
     },
     "nameservers": [
         "nola.ns.cloudflare.com",

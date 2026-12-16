@@ -7,15 +7,20 @@
     "prevalence": 0.000101,
     "sites": 1,
     "subdomains": [
-        "cf.production.us1.assets-proxy"
+        "cf.production.us1.assets-proxy",
+        "owp-static.production.us1.fd"
     ],
     "cnames": [
         {
             "original": "assets.klarnacdn.net",
             "resolved": "cf.production.us1.assets-proxy.klarna.net"
+        },
+        {
+            "original": "owp.klarna.com",
+            "resolved": "owp-static.production.us1.fd.klarna.net"
         }
     ],
-    "fingerprinting": 2,
+    "fingerprinting": 3,
     "resources": [
         {
             "rule": "klarna\\.net\\/video\\/25bccc6a-60f3-4d40-8a24-4bf48b0ad2ab\\/Web_HeroAnimation_ScreenSimplified_Payments_Overview_Herring_16x9_fr-BE_cropped_compressed\\.mp4",
@@ -216,11 +221,38 @@
                 "klarna.com",
                 "www.klarna.com"
             ]
+        },
+        {
+            "rule": "klarna\\.net\\/38b12937d261\\/1be2c35156de\\/telemetry",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "owp-static.production.us1.fd"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "owp.klarna.com",
+                    "resolved": "owp-static.production.us1.fd.klarna.net"
+                }
+            ],
+            "responseHashes": [
+                "5db78ed1775d9ba67ee175de2f0ba104281041990ba3684cca45fd7dc32df76c"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "klarna.com",
+                "www.klarna.com"
+            ]
         }
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0,
+    "cookies": 0.000101,
     "topInitiators": [
         {
             "domain": "first party",
@@ -228,14 +260,15 @@
         }
     ],
     "types": {
-        "Media": 16
+        "Media": 16,
+        "Fetch": 2
     },
     "nameservers": [
-        "edns7.ultradns.org",
-        "a1-74.akam.net",
-        "a12-65.akam.net",
-        "a5-64.akam.net",
         "a20-66.akam.net",
-        "edns7.ultradns.com"
+        "edns7.ultradns.com",
+        "a1-74.akam.net",
+        "edns7.ultradns.org",
+        "a12-65.akam.net",
+        "a5-64.akam.net"
     ]
 }

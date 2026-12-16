@@ -7,36 +7,14 @@
     "prevalence": 0.000201,
     "sites": 2,
     "subdomains": [
+        "csync",
+        "cdn-v",
         "cdn-c",
-        "csync"
+        "cdn"
     ],
     "cnames": [],
     "fingerprinting": 2,
     "resources": [
-        {
-            "rule": "skcrtxr\\.com\\/wrapper\\/js\\/rp-core-engine\\.js",
-            "cookies": 0,
-            "fingerprinting": 1,
-            "subdomains": [
-                "cdn-c"
-            ],
-            "apis": {
-                "window.localStorage": 2
-            },
-            "sites": 2,
-            "prevalence": 0.000201,
-            "cnames": [],
-            "responseHashes": [
-                "368ba6c916fb40204e3b1311f436a21f3be4f012dc7bb987420f31189a599c05"
-            ],
-            "type": "Script",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "habr.com",
-                "rt-english.com"
-            ]
-        },
         {
             "rule": "skcrtxr\\.com\\/user-sync-api\\/sync",
             "cookies": 0.000201,
@@ -49,14 +27,14 @@
             "prevalence": 0.000201,
             "cnames": [],
             "responseHashes": [
-                "eaa23b52a923626dce713d08363dd77f2bca9629e83cc9bd646c4c9beced139f"
+                "3dd986cd1f06bbf4596d221a381237c77d672aa7643dc44ceef299e0197400ab"
             ],
             "type": "XHR",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "habr.com",
-                "rt-english.com"
+                "rt-english.com",
+                "www.playground.ru"
             ]
         },
         {
@@ -77,16 +55,85 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "habr.com",
-                "rt-english.com"
+                "rt-english.com",
+                "www.playground.ru"
             ]
         },
         {
             "rule": "skcrtxr\\.com\\/api\\/v1\\/sape\\/usersync",
-            "cookies": 0.000201,
+            "cookies": 0.000101,
             "fingerprinting": 0,
             "subdomains": [
                 "csync"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [],
+            "type": "Image",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "rt-english.com",
+                "www.playground.ru"
+            ]
+        },
+        {
+            "rule": "skcrtxr\\.com\\/wrapper\\/vpaid\\.xml",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "cdn-v"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [
+                "9ea7ab660e22a90901ad3ec8602b63e462a960bba147c6e9d3d48f8d9e91cf43"
+            ],
+            "type": "Fetch",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "playground.ru",
+                "www.playground.ru"
+            ]
+        },
+        {
+            "rule": "skcrtxr\\.com\\/wrapper\\/js\\/adserver-vpaid-eng-v4\\.js",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "cdn-c"
+            ],
+            "apis": {
+                "window.localStorage": 2,
+                "window.innerWidth": 2,
+                "window.innerHeight": 2,
+                "Date.prototype.getTimezoneOffset": 2
+            },
+            "sites": 2,
+            "prevalence": 0.000201,
+            "cnames": [],
+            "responseHashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "playground.ru",
+                "www.playground.ru"
+            ]
+        },
+        {
+            "rule": "skcrtxr\\.com\\/vpaid\\/error",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "cdn"
             ],
             "apis": {},
             "sites": 2,
@@ -99,8 +146,8 @@
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
-                "habr.com",
-                "rt-english.com"
+                "playground.ru",
+                "www.playground.ru"
             ]
         }
     ],
@@ -109,26 +156,23 @@
     "cookies": 0.000201,
     "topInitiators": [
         {
-            "domain": "first party",
-            "prevalence": 0.375
+            "domain": "moe.video",
+            "prevalence": 0.8
         },
         {
             "domain": "acint.net",
-            "prevalence": 0.25
-        },
-        {
-            "domain": "yastatic.net",
-            "prevalence": 0.25
+            "prevalence": 0.13333333333333333
         },
         {
             "domain": "dmtgvn.com",
-            "prevalence": 0.125
+            "prevalence": 0.06666666666666667
         }
     ],
     "types": {
-        "Script": 2,
         "XHR": 2,
-        "Image": 4
+        "Image": 6,
+        "Fetch": 2,
+        "Script": 2
     },
     "nameservers": [
         "ns2.yandexcloud.net",

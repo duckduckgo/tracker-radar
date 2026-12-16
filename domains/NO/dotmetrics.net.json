@@ -12,6 +12,7 @@
     "subdomains": [
         "uk-script",
         "au-script",
+        "script",
         "rm-script"
     ],
     "cnames": [],
@@ -19,84 +20,96 @@
     "resources": [
         {
             "rule": "dotmetrics\\.net\\/door\\.js",
-            "cookies": 0,
+            "cookies": 0.000101,
             "fingerprinting": 1,
             "subdomains": [
                 "uk-script",
-                "au-script"
+                "au-script",
+                "script"
             ],
             "apis": {
                 "Date.prototype.getTime": 30,
-                "Date.prototype.getTimezoneOffset": 30
+                "Date.prototype.getTimezoneOffset": 30,
+                "Document.cookie getter": 1,
+                "Document.cookie setter": 1,
+                "window.localStorage": 1
             },
             "sites": 30,
             "prevalence": 0.00302,
             "cnames": [],
             "responseHashes": [
-                "b5ad0eab25dfd4b6762a8c66483c3e3c7abc3a970785ca710df33367c8210826",
-                "bd64d4535640a8abe283d5f18b12300afe74248a0b0257f6b0413d5a77d21236",
-                "6e323b199be2c6ce93b060d3b75b66db16f7827deab91d164bef7adde0618396",
-                "01d283bf35fd1d7478024c79ae7f8b06edda24eed33593b67cce5364c410de16",
-                "82d08308ff678d9589b9f6879b01da999b83cc7b9caa5b54b87ae74e99598eb8",
-                "bac2fe1f1cbeae29eccbaaa5b4fd41effda0489e22477d4fdfca0276db6d9f14",
-                "158b81b33e32d2aaed1038e451b3f578a65ddb7f59a0847b83b4e7efca4ed80c",
-                "93f75e7b2ddeae2338f85c15352a45930ad365cc77f2a15a90c8b46959fb0f7a",
-                "db23dfa6b603c0c619ddccbaa77cdcb4cd8bf55d7cfa429a6202e89b5f803807",
-                "24dc6c2bd6b82e757ad0238a1abd708856a8d53c1200ebb5862cc68d3daeda71",
-                "bfad7de71a3eeab2722c2db176df45db77096375b0e59aa1d718fa6058a7da08",
-                "686a19d12574bc2c8baf6930c672b4704727c029750c7b96efcddb358c0ebf8a",
-                "5597b2e69c4dc5aba7c85d245b820937cbda0a2bbe95634aff249d029131c4f5",
-                "45bacc3d92be868502afc9c2294e4d3aff676420e523e1b40fd21e28230cc12f",
-                "409e885ae4df6b31829237a7624426548e961ff6738cc18ef42425201c47f356",
-                "74d0448c90824bd85694b7bad8a0715164f57346f79476a754a71598f32c39d1",
-                "6d32690c82cb7777d6c32413e520066ef5bdd3034464c86a82ebad8436f492ef",
-                "95db7237b222eaa55238ad46ae7746367e0c5b2a536f1a939b41562e36d15ed1",
-                "8c2eb264e9831a41ea24c3a700a86475abbcd7f498563da97e0082228f367b5d",
-                "eeaa8b8892e88609ad3a56870f7eac865e56070ce57995615c423cfb602d7c83",
-                "b617f1e88acc8d58dc858c4b4a642bde887230dd1b39e051e116d0c39474441c",
-                "5547ceb5026a85130989d6c7e5bb12a8483feff64c026b9e2c783f3ca68cfccd",
-                "5a437617c2f6fc8820dcb7ca024a70909b8dfc0347cf3ff1b22f53567243778b",
-                "5474677b8e6a9cd36f9baf162f1a956f2f417edb0ab4f2ae3db6fcbdf166c28b",
-                "870a1612fa6b232e4e13bb9fdd6f73b5c019be51d05c69c5159e54fab60734a5",
-                "fba60ef7cfac583e25c85ae54e6d73651802b9798f666951dbbbf28615c03ae9",
-                "a7645c7e5b78b682cfd34f5f74cad79db605f8fdd80a2ad95d6fbfd7c192a412",
-                "f39ce384ee4d09cf1297bde1098c47661b4c842ea02a72c05f3e4c2405721c65",
-                "163e6d7c2054a68020ee8daf20de5371c5f5280f78f8ec4c153539a140689e73"
+                "03faff15b080fa8f0665eab59523eb6ae88356091ddd572011a8e3ce5ed17528",
+                "f0d3f219a3d84b2e31ec7829feeefdf2f14d942fb9b5e1c2a1b93b7f293e7c1d",
+                "42194441b405093b0f79546c59ce13a66100c64446896514db37b075812f97ea",
+                "582d8d67dc82d5b2231267d164be6e14541f2528ea10c58bbeb7a8a5ed47cd64",
+                "da0a85f227197987b9617560105a34f95abae17ef7f18b3efbb513c9b9a03ccf",
+                "a179a4635cd0b00a102751a2cdcaa907cd3b4b9c8022994a45febfc5a8c79e63",
+                "97343fb209234f22a9a48e15fb464431bfed2c45f3b10f7a8a25cddcdba2c829",
+                "68ece86242287e0ced2dad3463a7706b9660d50cb1533221966bc76b6a4db809",
+                "4b5cbaf5ed1823f58983fed0bd777075925377584dc0d058d51a8db9e6717966",
+                "47534d08d5a0352f626a0426756b2f68b785132f82c06c7c3744a9942fbc7f79",
+                "8bb97232657c83716523ae1ed8410e053efd15b386a0a6531de267f382edf4fa",
+                "81a6d0391503fdda534c06360c7d361b6c940998422912c3152bf0dbd8bd0df4",
+                "2431ebbc9736b29b682e52cdeb05fc417e52552bd50323586594ba25c04fafa5",
+                "7369611d4a30c58808ced6c299c98e78601261d1ee2964c8b097e5ee2a71c67c",
+                "63ea7dbdf98a5c5f8e0b4a61f10a240b9d7f3c680a8d4a763097f831cce359c5",
+                "49d3f0717c6cb730142d44087b95b73d9c10975c30ba34f54513af5f253bab0a",
+                "1c3819095d780a857a753216b91df9cd55be19a47ecfecdb5eae50364db9a804",
+                "843e11e25545a84719f8afdefcd89e8adcf4302d88b0aabb0575b25a70c25183",
+                "7b1b5b3cd706c57a2c7693566d5dd4e59d97db73841b39c512258351974ae9d3",
+                "5a74e7457713ee2efc0cbead1a0d531b2afd5c6155e54fa154c77856678d6bfa",
+                "467eb3fdff775922b35e82d38165f280ff8394ca764728640d4f83d92224a1a0",
+                "62498edced02745f3f98320bc046fdcfa843a4a23f6a812e8df48751bb97a6a0",
+                "174bd4836d5cd8c04cd0af1966fae04382a96afc7f342b60b2ac54b2c0ef7674",
+                "f4afa5b1d81b9f22e0e9b1f09b72979511118145b0b1fb375045c5965a7298f7",
+                "8698f4e7fa32838aab82b75f956b12801516e3dcc929078b5c01da1041ffc609",
+                "e25e473208d1350f0ef28890f8347975606b7685d81a9da9b1919a50376d8e65",
+                "d0fb310e7f6f2e4cd313c8cf367963b169a2fb1033907ad942d556d6c9c56606",
+                "91fa2e3f5cea61a13e0209a4785d5d277b8f088702165834ffb1c4a3ce71ac8d",
+                "a953ef84f5a0635fbd456f75272861c25c19b040b2cbce776994f1ecb49bf0df"
             ],
             "type": "Script",
-            "firstPartyCookies": {},
+            "firstPartyCookies": {
+                "DotMetrics.DomainCookie": {
+                    "ttl": 31536005,
+                    "length": 64,
+                    "prevalence": 0.00010054293183189222,
+                    "uniqueness": 1
+                }
+            },
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "techradar.com",
+                "www.dailymail.co.uk",
                 "www.express.co.uk",
+                "www.independent.co.uk",
                 "www.techradar.com",
                 "www.tomsguide.com",
                 "www.tomshardware.com",
-                "www.gamesradar.com",
-                "www.windowscentral.com",
-                "www.netmums.com",
-                "www.cyclingweekly.com",
-                "www.whathifi.com",
-                "www.guitarworld.com",
                 "www.bbcgoodfood.com",
-                "www.t3.com",
-                "www.mumsnet.com",
-                "www.androidcentral.com",
-                "www.livescience.com",
-                "www.smh.com.au",
+                "www.standard.co.uk",
+                "www.creativebloq.com",
+                "www.jutarnji.hr",
+                "www.space.com",
+                "www.whathifi.com",
                 "www.musicradar.com",
-                "www.pcgamer.com",
-                "www.standard.co.uk"
+                "www.dailymail.com",
+                "www.windowscentral.com",
+                "www.hellomagazine.com",
+                "www.guitarworld.com",
+                "www.mumsnet.com",
+                "www.gamesradar.com"
             ]
         },
         {
             "rule": "dotmetrics\\.net\\/hit\\.gif",
-            "cookies": 0.000201,
+            "cookies": 0.000302,
             "fingerprinting": 0,
             "subdomains": [
                 "uk-script",
                 "rm-script",
-                "au-script"
+                "au-script",
+                "script"
             ],
             "apis": {},
             "sites": 31,
@@ -108,28 +121,30 @@
             ],
             "type": "Image",
             "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
+            "firstPartyCookiesSent": {
+                "_li_dcdm_c": 0.00010054293183189222
+            },
             "exampleSites": [
                 "techradar.com",
+                "www.dailymail.co.uk",
                 "www.express.co.uk",
+                "www.independent.co.uk",
                 "www.techradar.com",
                 "www.tomsguide.com",
                 "www.tomshardware.com",
-                "www.digitalcameraworld.com",
-                "www.dailymail.com",
-                "www.cyclingweekly.com",
-                "www.livescience.com",
-                "www.androidcentral.com",
-                "www.abc.net.au",
-                "www.musicradar.com",
-                "www.hellomagazine.com",
-                "www.loudersound.com",
-                "www.bbcgoodfood.com",
-                "www.news.com.au",
                 "www.gamesradar.com",
-                "www.smh.com.au",
-                "www.skysports.com",
-                "www.windowscentral.com"
+                "www.mumsnet.com",
+                "global.techradar.com",
+                "www.guitarworld.com",
+                "www.loudersound.com",
+                "www.news.com.au",
+                "www.abc.net.au",
+                "www.creativebloq.com",
+                "www.space.com",
+                "www.dailymail.com",
+                "www.pcgamer.com",
+                "www.windowscentral.com",
+                "www.standard.co.uk"
             ]
         },
         {
@@ -138,11 +153,11 @@
             "fingerprinting": 0,
             "subdomains": [
                 "uk-script",
-                "au-script"
+                "script"
             ],
             "apis": {},
-            "sites": 28,
-            "prevalence": 0.00282,
+            "sites": 27,
+            "prevalence": 0.00271,
             "cnames": [],
             "responseHashes": [
                 "b96aa530b30bbf5bd353fa8cdb8f8839518429d5f5c8404427fb04ee353e2bbf"
@@ -152,43 +167,44 @@
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "techradar.com",
+                "www.dailymail.co.uk",
                 "www.express.co.uk",
                 "www.techradar.com",
                 "www.tomsguide.com",
                 "www.tomshardware.com",
-                "www.livescience.com",
-                "www.skysports.com",
+                "www.digitalcameraworld.com",
+                "www.netmums.com",
+                "www.whathifi.com",
+                "www.jutarnji.hr",
                 "www.pcgamer.com",
-                "www.radiotimes.com",
-                "www.windowscentral.com",
-                "www.mumsnet.com",
-                "www.androidcentral.com",
-                "www.t3.com",
-                "www.space.com",
-                "www.guitarworld.com",
-                "www.cyclingweekly.com",
-                "www.standard.co.uk",
-                "www.smh.com.au",
+                "www.musicradar.com",
+                "www.skysports.com",
                 "www.hellomagazine.com",
-                "www.loudersound.com"
+                "www.gamesradar.com",
+                "www.windowscentral.com",
+                "www.space.com",
+                "www.bbcgoodfood.com",
+                "www.creativebloq.com",
+                "www.dailymail.com"
             ]
         },
         {
             "rule": "dotmetrics\\.net\\/Scripts\\/script\\.js",
-            "cookies": 0.000201,
+            "cookies": 0.000302,
             "fingerprinting": 1,
             "subdomains": [
-                "au-script"
+                "au-script",
+                "uk-script"
             ],
             "apis": {
-                "window.localStorage": 2,
-                "Document.cookie getter": 2,
-                "Date.prototype.getTimezoneOffset": 2,
-                "Date.prototype.getTime": 2,
-                "Document.cookie setter": 2
+                "window.localStorage": 3,
+                "Document.cookie getter": 3,
+                "Date.prototype.getTimezoneOffset": 3,
+                "Date.prototype.getTime": 3,
+                "Document.cookie setter": 3
             },
-            "sites": 2,
-            "prevalence": 0.000201,
+            "sites": 3,
+            "prevalence": 0.000302,
             "cnames": [],
             "responseHashes": [
                 "1fc52b2f2006b0240033bf1d3b36fee3d80c15a69cb53963688df00e02b5800b"
@@ -198,108 +214,132 @@
                 "DM_SitId1615": {
                     "ttl": null,
                     "length": 1,
-                    "prevalence": 0.0001006238679814852,
+                    "prevalence": 0.00010054293183189222,
                     "uniqueness": 1
                 },
                 "DM_SitId1615SecId13587": {
                     "ttl": null,
                     "length": 1,
-                    "prevalence": 0.0001006238679814852,
+                    "prevalence": 0.00010054293183189222,
                     "uniqueness": 1
                 },
                 "DotMetricsTimeOnPage": {
-                    "ttl": 12,
+                    "ttl": 31,
                     "length": 4,
-                    "prevalence": 0.0001006238679814852,
+                    "prevalence": 0.0003016287954956767,
+                    "uniqueness": 0.3333333333333333
+                },
+                "DM_SitId1146": {
+                    "ttl": null,
+                    "length": 1,
+                    "prevalence": 0.00010054293183189222,
+                    "uniqueness": 1
+                },
+                "DM_SitId1146SecId6669": {
+                    "ttl": null,
+                    "length": 1,
+                    "prevalence": 0.00010054293183189222,
                     "uniqueness": 1
                 },
                 "DM_SitId1554": {
                     "ttl": null,
                     "length": 1,
-                    "prevalence": 0.0001006238679814852,
+                    "prevalence": 0.00010054293183189222,
                     "uniqueness": 1
                 },
                 "DM_SitId1554SecId13056": {
                     "ttl": null,
                     "length": 1,
-                    "prevalence": 0.0001006238679814852,
+                    "prevalence": 0.00010054293183189222,
                     "uniqueness": 1
                 }
             },
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "abc.net.au",
+                "www.independent.co.uk",
                 "www.news.com.au"
             ]
         },
         {
             "rule": "dotmetrics\\.net\\/SiteEvent\\.dotmetrics",
-            "cookies": 0.000201,
+            "cookies": 0.000302,
             "fingerprinting": 0,
             "subdomains": [
-                "au-script"
+                "au-script",
+                "uk-script"
             ],
             "apis": {},
-            "sites": 2,
-            "prevalence": 0.000201,
+            "sites": 3,
+            "prevalence": 0.000302,
             "cnames": [],
             "responseHashes": [
-                "4986cd53cd2e86ba673b4efbf2e62bb7a7b032955816ec545a0fee44e228af1d"
+                "cb8d9c09178f160c36ccf92565f6dbde865d28dc20937300ef57e443d8194583",
+                "ccfad5da787f6b4309410f5f4665b57a7ae23e6669995095367cc1c0854a403c"
             ],
             "type": "Script",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
                 "abc.net.au",
+                "www.independent.co.uk",
                 "www.news.com.au"
             ]
         }
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.000201,
+    "cookies": 0.000302,
     "topInitiators": [
         {
             "domain": "privacy-mgmt.com",
-            "prevalence": 0.5263157894736842
+            "prevalence": 0.46956521739130436
         },
         {
             "domain": "first party",
-            "prevalence": 0.3157894736842105
+            "prevalence": 0.30434782608695654
         },
         {
             "domain": "googletagmanager.com",
-            "prevalence": 0.043859649122807015
-        },
-        {
-            "domain": "webcontentassessor.com",
-            "prevalence": 0.02631578947368421
-        },
-        {
-            "domain": "adlightning.com",
-            "prevalence": 0.02631578947368421
+            "prevalence": 0.043478260869565216
         },
         {
             "domain": "privacy-center.org",
-            "prevalence": 0.02631578947368421
+            "prevalence": 0.043478260869565216
+        },
+        {
+            "domain": "webcontentassessor.com",
+            "prevalence": 0.034782608695652174
+        },
+        {
+            "domain": "dailymail.com",
+            "prevalence": 0.02608695652173913
+        },
+        {
+            "domain": "adlightning.com",
+            "prevalence": 0.02608695652173913
+        },
+        {
+            "domain": "dotmetrics.rocks",
+            "prevalence": 0.017391304347826087
         },
         {
             "domain": "inmobi.com",
-            "prevalence": 0.017543859649122806
+            "prevalence": 0.017391304347826087
         },
         {
             "domain": "4strokemedia.com",
-            "prevalence": 0.017543859649122806
+            "prevalence": 0.017391304347826087
         }
     ],
     "types": {
-        "Script": 62,
+        "Script": 63,
         "Image": 31
     },
     "nameservers": [
-        "ns-1850.awsdns-39.co.uk",
-        "ns-207.awsdns-25.com",
         "ns-720.awsdns-26.net",
+        "ns-207.awsdns-25.com",
+        "ns-1850.awsdns-39.co.uk",
         "ns-1476.awsdns-56.org"
     ]
 }

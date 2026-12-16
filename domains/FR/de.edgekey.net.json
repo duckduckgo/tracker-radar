@@ -9,21 +9,21 @@
     "source": [
         "DuckDuckGo-FR"
     ],
-    "prevalence": 0.000706,
-    "sites": 7,
+    "prevalence": 0.000907,
+    "sites": 9,
     "subdomains": [
+        "accounts.bahn",
         "server.sgtm-legacy.kleinanzeigen",
-        "gateway.kleinanzeigen",
         "ssl.zdf"
     ],
     "cnames": [
         {
-            "original": "api.zdf.de",
-            "resolved": "ssl.zdf.de.edgekey.net"
+            "original": "accounts.bahn.de",
+            "resolved": "accounts.bahn.de.edgekey.net"
         },
         {
-            "original": "gateway.kleinanzeigen.de",
-            "resolved": "gateway.kleinanzeigen.de.edgekey.net"
+            "original": "api.zdf.de",
+            "resolved": "ssl.zdf.de.edgekey.net"
         },
         {
             "original": "server.sgtm-legacy.kleinanzeigen.de",
@@ -32,6 +32,31 @@
     ],
     "fingerprinting": 1,
     "resources": [
+        {
+            "rule": "de\\.edgekey\\.net\\/auth\\/realms\\/db\\/protocol\\/openid-connect\\/auth",
+            "cookies": 0.000202,
+            "fingerprinting": 0,
+            "subdomains": [
+                "accounts.bahn"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "accounts.bahn.de",
+                    "resolved": "accounts.bahn.de.edgekey.net"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Document",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "bahn.de",
+                "www.bahn.de"
+            ]
+        },
         {
             "rule": "de\\.edgekey\\.net\\/g\\/collect",
             "cookies": 0,
@@ -60,31 +85,6 @@
             ]
         },
         {
-            "rule": "de\\.edgekey\\.net\\/ka-performance-statistics-ingestion-api\\/stat-ingestion\\/v1\\/events",
-            "cookies": 0.000202,
-            "fingerprinting": 0,
-            "subdomains": [
-                "gateway.kleinanzeigen"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.000202,
-            "cnames": [
-                {
-                    "original": "gateway.kleinanzeigen.de",
-                    "resolved": "gateway.kleinanzeigen.de.edgekey.net"
-                }
-            ],
-            "responseHashes": [],
-            "type": "Fetch",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "kleinanzeigen.de",
-                "www.kleinanzeigen.de"
-            ]
-        },
-        {
             "rule": "de\\.edgekey\\.net\\/graphql",
             "cookies": 0,
             "fingerprinting": 0,
@@ -101,7 +101,7 @@
                 }
             ],
             "responseHashes": [
-                "46ce465f72a30c32e80da43bb47da1cd350f7ede857b44396a8fa16a26e8463d"
+                "c234fd07e989133374b24a6628e7d635658c06cb965973211bb957735d1e879c"
             ],
             "type": "Fetch",
             "firstPartyCookies": {},
@@ -139,7 +139,7 @@
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.000202,
+    "cookies": 0.000302,
     "topInitiators": [
         {
             "domain": "first party",
@@ -151,7 +151,8 @@
         }
     ],
     "types": {
-        "Fetch": 6,
+        "Document": 2,
+        "Fetch": 4,
         "Preflight": 2
     },
     "nameservers": []

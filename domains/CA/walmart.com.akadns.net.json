@@ -9,12 +9,22 @@
     "source": [
         "DuckDuckGo-CA"
     ],
-    "prevalence": 0.000101,
-    "sites": 1,
+    "prevalence": 0.000202,
+    "sites": 2,
     "subdomains": [
-        "b.www-cdn"
+        "b.business-cdn",
+        "b.www-cdn",
+        "a.www-cdn"
     ],
     "cnames": [
+        {
+            "original": "a.www.walmart.com",
+            "resolved": "a.www-cdn.walmart.com.akadns.net"
+        },
+        {
+            "original": "b.business.walmart.com",
+            "resolved": "b.business-cdn.walmart.com.akadns.net"
+        },
         {
             "original": "b.www.walmart.com",
             "resolved": "b.www-cdn.walmart.com.akadns.net"
@@ -23,10 +33,11 @@
     "fingerprinting": 2,
     "resources": [
         {
-            "rule": "walmart\\.com\\.akadns\\.net\\/log\\.gif",
+            "rule": "walmart\\.com\\.akadns\\.net\\/rum\\.js",
             "cookies": 0.000202,
-            "fingerprinting": 0,
+            "fingerprinting": 2,
             "subdomains": [
+                "b.business-cdn",
                 "b.www-cdn"
             ],
             "apis": {},
@@ -34,14 +45,16 @@
             "prevalence": 0.000202,
             "cnames": [
                 {
+                    "original": "b.business.walmart.com",
+                    "resolved": "b.business-cdn.walmart.com.akadns.net"
+                },
+                {
                     "original": "b.www.walmart.com",
                     "resolved": "b.www-cdn.walmart.com.akadns.net"
                 }
             ],
-            "responseHashes": [
-                "13f86bd1a6d578ee82ca0c54a9a634e03d8d7db09380d72590b158f173f53790"
-            ],
-            "type": "Ping",
+            "responseHashes": [],
+            "type": "Script",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
@@ -51,15 +64,20 @@
         },
         {
             "rule": "walmart\\.com\\.akadns\\.net\\/rum\\.gif",
-            "cookies": 0.000202,
+            "cookies": 0.000302,
             "fingerprinting": 0,
             "subdomains": [
+                "b.business-cdn",
                 "b.www-cdn"
             ],
             "apis": {},
-            "sites": 2,
-            "prevalence": 0.000202,
+            "sites": 3,
+            "prevalence": 0.000302,
             "cnames": [
+                {
+                    "original": "b.business.walmart.com",
+                    "resolved": "b.business-cdn.walmart.com.akadns.net"
+                },
                 {
                     "original": "b.www.walmart.com",
                     "resolved": "b.www-cdn.walmart.com.akadns.net"
@@ -67,6 +85,64 @@
             ],
             "responseHashes": [
                 "13f86bd1a6d578ee82ca0c54a9a634e03d8d7db09380d72590b158f173f53790"
+            ],
+            "type": "Ping",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "walmart.com",
+                "business.walmart.com",
+                "www.walmart.com"
+            ]
+        },
+        {
+            "rule": "walmart\\.com\\.akadns\\.net\\/rum\\.gif",
+            "cookies": 0.000202,
+            "fingerprinting": 0,
+            "subdomains": [
+                "b.business-cdn",
+                "b.www-cdn"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "b.business.walmart.com",
+                    "resolved": "b.business-cdn.walmart.com.akadns.net"
+                },
+                {
+                    "original": "b.www.walmart.com",
+                    "resolved": "b.www-cdn.walmart.com.akadns.net"
+                }
+            ],
+            "responseHashes": [],
+            "type": "Image",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "walmart.com",
+                "www.walmart.com"
+            ]
+        },
+        {
+            "rule": "walmart\\.com\\.akadns\\.net\\/analytics",
+            "cookies": 0.000202,
+            "fingerprinting": 0,
+            "subdomains": [
+                "a.www-cdn"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.000202,
+            "cnames": [
+                {
+                    "original": "a.www.walmart.com",
+                    "resolved": "a.www-cdn.walmart.com.akadns.net"
+                }
+            ],
+            "responseHashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
             ],
             "type": "Ping",
             "firstPartyCookies": {},
@@ -95,7 +171,7 @@
             "responseHashes": [
                 "13f86bd1a6d578ee82ca0c54a9a634e03d8d7db09380d72590b158f173f53790"
             ],
-            "type": "XHR",
+            "type": "Ping",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
@@ -108,7 +184,7 @@
         "CDN"
     ],
     "performance": {},
-    "cookies": 0.000101,
+    "cookies": 0.000202,
     "topInitiators": [
         {
             "domain": "walmartimages.com",
@@ -116,8 +192,9 @@
         }
     ],
     "types": {
-        "Ping": 4,
-        "XHR": 2
+        "Script": 2,
+        "Ping": 7,
+        "Image": 2
     },
     "nameservers": []
 }

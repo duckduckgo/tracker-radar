@@ -7,11 +7,11 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.0000275,
-    "sites": 4,
+    "prevalence": 0.0000343,
+    "sites": 5,
     "subdomains": [
-        "cdn",
         "logging",
+        "cdn",
         "www"
     ],
     "cnames": [
@@ -20,8 +20,32 @@
             "resolved": "www.hotelplanner.com"
         }
     ],
-    "fingerprinting": 1,
+    "fingerprinting": 2,
     "resources": [
+        {
+            "rule": "hotelplanner\\.com\\/v1\\/logging",
+            "cookies": 0,
+            "fingerprinting": 1,
+            "subdomains": [
+                "logging"
+            ],
+            "apis": {
+                "Date.prototype.getTime": 1
+            },
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "cd497532e137fc0ce8d28b216c465a5f3f2b7c00c31f3c358f6cc0ade896b87e"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "hotels-rates.com",
+                "www.reservations.com"
+            ]
+        },
         {
             "rule": "hotelplanner\\.com\\/js\\/partners\\/client-1\\.0\\.3\\.min\\.js",
             "cookies": 0,
@@ -50,30 +74,6 @@
             ]
         },
         {
-            "rule": "hotelplanner\\.com\\/v1\\/logging",
-            "cookies": 0,
-            "fingerprinting": 1,
-            "subdomains": [
-                "logging"
-            ],
-            "apis": {
-                "Date.prototype.getTime": 2
-            },
-            "sites": 2,
-            "prevalence": 0.0000137,
-            "cnames": [],
-            "responseHashes": [
-                "cd497532e137fc0ce8d28b216c465a5f3f2b7c00c31f3c358f6cc0ade896b87e"
-            ],
-            "type": "Script",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "reservations.com",
-                "www.reservations.com"
-            ]
-        },
-        {
             "rule": "hotelplanner\\.com\\/Common\\/Cfcs\\/Services\\/OfflineSession\\.cfc",
             "cookies": 0.0000137,
             "fingerprinting": 0,
@@ -90,7 +90,7 @@
                 }
             ],
             "responseHashes": [
-                "07e56cf84ad0de9a92d18fefc536a2ae52dd6a5ca5ed9fb1f4359d6e950565ff"
+                "7af04ece7da042220399424aa096218cd62a5644bb12f4b689254dfc40241959"
             ],
             "type": "Script",
             "firstPartyCookies": {},
@@ -112,7 +112,7 @@
             "prevalence": 0.0000137,
             "cnames": [],
             "responseHashes": [
-                "bedb130d085e12a6dcd9bc6dbec6fa7ac679cf0214f0e7086caa808402aa9ba5"
+                "6a14dc15f0094717307222b09474b411d92ea054c31f8e5f67ac8c231d509233"
             ],
             "type": "Script",
             "firstPartyCookies": {},
@@ -125,22 +125,26 @@
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0.0000137,
+    "cookies": 0.0000206,
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 0.7777777777777778
+            "prevalence": 0.7142857142857143
         },
         {
             "domain": "hotelplanner.com",
-            "prevalence": 0.2222222222222222
+            "prevalence": 0.21428571428571427
+        },
+        {
+            "domain": "cloudflareinsights.com",
+            "prevalence": 0.07142857142857142
         }
     ],
     "types": {
         "Script": 8
     },
     "nameservers": [
-        "lovisa.ns.cloudflare.com",
-        "osmar.ns.cloudflare.com"
+        "osmar.ns.cloudflare.com",
+        "lovisa.ns.cloudflare.com"
     ]
 }

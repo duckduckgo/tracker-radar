@@ -4,13 +4,15 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.0000206,
-    "sites": 3,
+    "prevalence": 0.0000275,
+    "sites": 4,
     "subdomains": [
-        "sentry.internal"
+        "sentry.internal",
+        "stats",
+        "images.services.tind-customer"
     ],
     "cnames": [],
-    "fingerprinting": 0,
+    "fingerprinting": 2,
     "resources": [
         {
             "rule": "tind\\.io\\/api\\/38\\/envelope\\/",
@@ -35,11 +37,118 @@
                 "digitallibrary.un.org",
                 "lawcat.berkeley.edu"
             ]
+        },
+        {
+            "rule": "tind\\.io\\/piwik\\.js",
+            "cookies": 0.0000137,
+            "fingerprinting": 2,
+            "subdomains": [
+                "stats"
+            ],
+            "apis": {
+                "Document.cookie getter": 2,
+                "window.name": 2,
+                "NavigatorUAData.prototype.brands": 2,
+                "NavigatorUAData.prototype.platform": 2,
+                "NavigatorUAData.prototype.getHighEntropyValues": 2,
+                "Navigator.prototype.userAgent": 2,
+                "Navigator.prototype.mimeTypes": 2,
+                "Navigator.prototype.javaEnabled": 2,
+                "Navigator.prototype.cookieEnabled": 2,
+                "Screen.prototype.width": 2,
+                "Screen.prototype.height": 2,
+                "Date.prototype.getTime": 2,
+                "Navigator.prototype.platform": 2,
+                "Document.cookie setter": 2
+            },
+            "sites": 3,
+            "prevalence": 0.0000206,
+            "cnames": [],
+            "responseHashes": [
+                "cf75a64173bf9134e5013b1d6c5e00a63c5d5239cc952e3a0a99529facd0b344"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {
+                "_pk_id.1187.1927": {
+                    "ttl": 33955205,
+                    "length": 28,
+                    "prevalence": 0.000006869169792138922,
+                    "uniqueness": 1
+                },
+                "_pk_ses.1187.1927": {
+                    "ttl": 1804,
+                    "length": 1,
+                    "prevalence": 0.000006869169792138922,
+                    "uniqueness": 1
+                },
+                "_pk_id.1165.3abf": {
+                    "ttl": 33955205,
+                    "length": 28,
+                    "prevalence": 0.000006869169792138922,
+                    "uniqueness": 1
+                },
+                "_pk_ses.1165.3abf": {
+                    "ttl": 1804,
+                    "length": 1,
+                    "prevalence": 0.000006869169792138922,
+                    "uniqueness": 1
+                }
+            },
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "berkeley.edu",
+                "digitallibrary.un.org",
+                "lawcat.berkeley.edu"
+            ]
+        },
+        {
+            "rule": "tind\\.io\\/piwik\\.php",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "stats"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "type": "Ping",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "berkeley.edu",
+                "digitallibrary.un.org"
+            ]
+        },
+        {
+            "rule": "tind\\.io\\/kharbooza\\/undl\\/system-settings\\/102028b9-7e72-4f2c-a1ca-83ed4c5ab426\\/original\\.png\\/w960\\.webp",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "images.services.tind-customer"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "468a41804fd2d25f48b55df62f7f6a4eba52854cb5989e56b737aac0a8ed43d7"
+            ],
+            "type": "Image",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "un.org",
+                "digitallibrary.un.org"
+            ]
         }
     ],
     "categories": [],
     "performance": {},
-    "cookies": 0,
+    "cookies": 0.0000137,
     "topInitiators": [
         {
             "domain": "first party",
@@ -47,12 +156,15 @@
         }
     ],
     "types": {
-        "Fetch": 4
+        "Fetch": 4,
+        "Script": 3,
+        "Ping": 2,
+        "Image": 2
     },
     "nameservers": [
-        "ns3.dnsimple.com",
         "ns4.dnsimple.com",
-        "ns1.dnsimple.com",
-        "ns2.dnsimple.com"
+        "ns3.dnsimple.com",
+        "ns2.dnsimple.com",
+        "ns1.dnsimple.com"
     ]
 }

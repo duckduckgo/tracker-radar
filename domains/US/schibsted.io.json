@@ -7,12 +7,14 @@
     "source": [
         "DuckDuckGo-US"
     ],
-    "prevalence": 0.0000618,
-    "sites": 9,
+    "prevalence": 0.000055,
+    "sites": 8,
     "subdomains": [
         "cogwheel.inventory",
         "sdkconfig.pulse",
-        "ads.inventory"
+        "sdkconfig.pulse-internal-pre",
+        "ads.inventory",
+        "dc"
     ],
     "cnames": [],
     "fingerprinting": 0,
@@ -37,7 +39,7 @@
             "exampleSites": [
                 "e24.no",
                 "omni.se",
-                "www.bt.no",
+                "www.godt.no",
                 "www.tek.no"
             ]
         },
@@ -46,13 +48,15 @@
             "cookies": 0,
             "fingerprinting": 0,
             "subdomains": [
-                "sdkconfig.pulse"
+                "sdkconfig.pulse",
+                "sdkconfig.pulse-internal-pre"
             ],
             "apis": {},
-            "sites": 9,
-            "prevalence": 0.0000618,
+            "sites": 8,
+            "prevalence": 0.000055,
             "cnames": [],
             "responseHashes": [
+                "52a26271196a3da7ab2a682eea0de250a9cde1a716966dfc84648e0f3a238d3f",
                 "83cb5d20753048ddc679e625bfe75f45b17d373d50713a76b9a304f79823d377"
             ],
             "type": "Fetch",
@@ -61,9 +65,8 @@
             "exampleSites": [
                 "e24.no",
                 "omni.se",
-                "www.adressa.no",
-                "www.aftenbladet.no",
                 "www.aftenposten.no",
+                "www.aftenbladet.no",
                 "www.bt.no",
                 "www.godt.no",
                 "www.tek.no",
@@ -78,8 +81,8 @@
                 "ads.inventory"
             ],
             "apis": {},
-            "sites": 7,
-            "prevalence": 0.000048,
+            "sites": 8,
+            "prevalence": 0.000055,
             "cnames": [],
             "responseHashes": [
                 "0a673b28069f9bee1c1d5625c14f76a54f4184f31e55721ac674d2942d8aa70a"
@@ -90,11 +93,56 @@
             "exampleSites": [
                 "e24.no",
                 "omni.se",
-                "www.aftenbladet.no",
                 "www.aftenposten.no",
+                "www.aftenbladet.no",
                 "www.bt.no",
+                "www.godt.no",
                 "www.tek.no",
                 "www.tv.nu"
+            ]
+        },
+        {
+            "rule": "schibsted\\.io\\/api\\/v1\\/track\\/sdrn:schibsted:client:godt",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "dc"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "type": "Ping",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "godt.no",
+                "www.godt.no"
+            ]
+        },
+        {
+            "rule": "schibsted\\.io\\/api\\/v1\\/track\\/sdrn:schibsted:client:tekno",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "dc"
+            ],
+            "apis": {},
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ],
+            "type": "Ping",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "tek.no",
+                "www.tek.no"
             ]
         }
     ],
@@ -104,21 +152,22 @@
     "topInitiators": [
         {
             "domain": "first party",
-            "prevalence": 0.8571428571428571
+            "prevalence": 0.8787878787878788
         },
         {
             "domain": "datadoghq-browser-agent.com",
-            "prevalence": 0.14285714285714285
+            "prevalence": 0.12121212121212122
         }
     ],
     "types": {
-        "Script": 11,
-        "Fetch": 9
+        "Script": 12,
+        "Fetch": 8,
+        "Ping": 4
     },
     "nameservers": [
-        "ns-791.awsdns-34.net",
         "ns-1082.awsdns-07.org",
         "ns-182.awsdns-22.com",
-        "ns-2019.awsdns-60.co.uk"
+        "ns-2019.awsdns-60.co.uk",
+        "ns-791.awsdns-34.net"
     ]
 }

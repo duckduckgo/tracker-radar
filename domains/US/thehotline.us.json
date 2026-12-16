@@ -18,16 +18,18 @@
         {
             "rule": "thehotline\\.us\\/conditional-gtm\\/conditional-gtm\\.js",
             "cookies": 0,
-            "fingerprinting": 0,
+            "fingerprinting": 1,
             "subdomains": [
                 "lib"
             ],
-            "apis": {},
+            "apis": {
+                "Navigator.prototype.doNotTrack": 2
+            },
             "sites": 2,
             "prevalence": 0.0000137,
             "cnames": [],
             "responseHashes": [
-                "0d4c3f9ecccbd3e206d73193be1ed0e1a745f5e6f5ed1f56582773f4af1d0a64"
+                "4aa804495f679eda3861896bd27b2de5f757fe98a66feb163fa48e0efb1365ac"
             ],
             "type": "Script",
             "firstPartyCookies": {},
@@ -108,18 +110,42 @@
         {
             "rule": "thehotline\\.us\\/genesys-notice\\/thl-genesys-notice\\.js",
             "cookies": 0,
-            "fingerprinting": 0,
+            "fingerprinting": 1,
             "subdomains": [
                 "lib"
+            ],
+            "apis": {
+                "window.localStorage": 2
+            },
+            "sites": 2,
+            "prevalence": 0.0000137,
+            "cnames": [],
+            "responseHashes": [
+                "c8d8ef4a9937c1477171cad77d5c6ca1dbb30ba8de11f5d12ab1743bcaf993a8"
+            ],
+            "type": "Script",
+            "firstPartyCookies": {},
+            "firstPartyCookiesSent": {},
+            "exampleSites": [
+                "thehotline.org",
+                "www.thehotline.org"
+            ]
+        },
+        {
+            "rule": "thehotline\\.us\\/",
+            "cookies": 0,
+            "fingerprinting": 0,
+            "subdomains": [
+                "geo.workers"
             ],
             "apis": {},
             "sites": 2,
             "prevalence": 0.0000137,
             "cnames": [],
             "responseHashes": [
-                "055ec8c0c8898a91d7213c119c4cbf18ec1c7f6941122f77be756c2f9f4bb821"
+                "e60d2a30b1d715a3bb10d02f1b26befe8fdd93b06a00e15a7ccf14c49c53ccca"
             ],
-            "type": "Script",
+            "type": "Fetch",
             "firstPartyCookies": {},
             "firstPartyCookiesSent": {},
             "exampleSites": [
@@ -192,28 +218,6 @@
                 "thehotline.org",
                 "www.thehotline.org"
             ]
-        },
-        {
-            "rule": "thehotline\\.us\\/",
-            "cookies": 0,
-            "fingerprinting": 0,
-            "subdomains": [
-                "geo.workers"
-            ],
-            "apis": {},
-            "sites": 2,
-            "prevalence": 0.0000137,
-            "cnames": [],
-            "responseHashes": [
-                "e60d2a30b1d715a3bb10d02f1b26befe8fdd93b06a00e15a7ccf14c49c53ccca"
-            ],
-            "type": "Fetch",
-            "firstPartyCookies": {},
-            "firstPartyCookiesSent": {},
-            "exampleSites": [
-                "thehotline.org",
-                "www.thehotline.org"
-            ]
         }
     ],
     "categories": [],
@@ -227,11 +231,11 @@
     ],
     "types": {
         "Script": 10,
-        "Font": 6,
-        "Fetch": 2
+        "Fetch": 2,
+        "Font": 6
     },
     "nameservers": [
-        "gwen.ns.cloudflare.com",
-        "simon.ns.cloudflare.com"
+        "simon.ns.cloudflare.com",
+        "gwen.ns.cloudflare.com"
     ]
 }
